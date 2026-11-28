@@ -1,5 +1,18 @@
 [
  {
+  "id": "2026-11-28-tiktok-privacy",
+  "date": "2026-11-28",
+  "slug": "tiktok",
+  "company": "TikTok",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy (EEA)",
+  "kind": "change",
+  "added": 0,
+  "removed": 1,
+  "minor": true,
+  "minorReason": "no changed lines"
+ },
+ {
   "id": "2026-11-27-breyer-chat-control",
   "date": "2026-11-27",
   "slug": "breyer",
