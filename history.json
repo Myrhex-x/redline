@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-11-29-meta-privacy",
+  "date": "2026-11-29",
+  "slug": "meta",
+  "company": "Meta (Facebook, Instagram, Messenger)",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 234,
+  "removed": 144
+ },
+ {
   "id": "2026-11-28-tiktok-privacy",
   "date": "2026-11-28",
   "slug": "tiktok",
