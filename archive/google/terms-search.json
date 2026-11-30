@@ -19,10 +19,10 @@
   },
   {
    "doc": "privacy",
-   "chars": 91459
+   "chars": 93098
   }
  ],
- "totalChars": 159347,
+ "totalChars": 160986,
  "terms": [
   {
    "group": "eu",
@@ -224,11 +224,11 @@
    "samples": [
     {
      "doc": "privacy",
-     "quote": "…We use different technologies to process your information for these purposes. We use automated systems that analyze your content to provide you with things like customized search results, personalized ads, or other features tailored to ho…"
+     "quote": "…We use different technologies to process your information for these purposes. We use automated systems that analyze your content to provide you with things like tailored search results, personalized ads, or other features tailored to how…"
     },
     {
      "doc": "privacy",
-     "quote": "…e customized search results, personalized ads, or other features tailored to how you use our services. And we analyze your content to help us detect abuse such as spam, malware, and illegal content. We also use algorithms to recognize patte…"
+     "quote": "…ike tailored search results, personalized ads, or other features tailored to how you use our services. And we analyze your content to help us detect abuse such as spam, malware, and illegal content. We also use algorithms to recognize patte…"
     },
     {
      "doc": "privacy",

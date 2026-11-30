@@ -1,0 +1,62 @@
+{
+ "id": "2026-11-30-proton-security",
+ "date": "2026-11-30",
+ "slug": "proton",
+ "doc": "security",
+ "hunks": [
+  {
+   "header": "@@ -115,10 +115,9 @@ The easiest way to send end-to-end encrypted emails is if both the sender and re",
+   "lines": [
+    {
+     "t": " ",
+     "s": "However, you can use our Password-protected Emails feature to send secure emails to people who don’t use Proton Mail."
+    },
+    {
+     "t": " ",
+     "s": "Simply select a password in the composer before you click send, and your email will be inaccessible to both Proton and your recipient’s email provider."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "2FA with hardware security keys"
+    },
+    {
+     "t": "+",
+     "s": "Two-factor authentication (2FA)"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Keep your Proton Account safe. You can use hardware security keys to verify your identity via two-factor authentication (2FA) . We support YubiKey and other U2F/FIDO2-compliant keys."
+    },
+    {
+     "t": "-",
+     "s": "Due to their physical nature, security keys are one of the best ways to protect your account, as online attackers cannot get their hands on them. No more reaching for your phone to open an authenticator app either."
+    },
+    {
+     "t": "+",
+     "s": "Keep your Proton Account safe with 2FA. Use Proton Authenticator to generate one-time codes from your phone, or a hardware security key (YubiKey and other U2F/FIDO2 keys) for the strongest protection: physical keys are impossible for online attackers to steal."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Enhanced tracking protection"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
