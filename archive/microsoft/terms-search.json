@@ -3,7 +3,7 @@
  "documents": [
   {
    "doc": "eu-reports",
-   "chars": 10195
+   "chars": 9350
   },
   {
    "doc": "photodna",
@@ -18,7 +18,7 @@
    "chars": 212749
   }
  ],
- "totalChars": 230602,
+ "totalChars": 229757,
  "terms": [
   {
    "group": "eu",
@@ -70,7 +70,7 @@
    "samples": [
     {
      "doc": "eu-reports",
-     "quote": "…t to the National Center for Missing and Exploited Children (NCMEC). 2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (GroupMe) 2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (O…"
+     "quote": "…nt to the National Center for Missing and Exploited Children (NCMEC). 2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (GroupMe) 2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (O…"
     },
     {
      "doc": "eu-reports",
@@ -110,7 +110,7 @@
    "samples": [
     {
      "doc": "eu-reports",
-     "quote": "…e in the European Union and reporting such content to the National Center for Missing and Exploited Children (NCMEC). 2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (GroupMe) 2025 Microsoft Transparen…"
+     "quote": "…e in the European Union and reporting such content to the National Center for Missing and Exploited Children (NCMEC). 2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (GroupMe) 2025 Microsoft Transparenc…"
     },
     {
      "doc": "photodna",

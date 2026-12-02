@@ -1,5 +1,60 @@
 [
  {
+  "id": "2026-12-02-breyer-chat-control",
+  "date": "2026-12-02",
+  "slug": "breyer",
+  "company": "Patrick Breyer (MEP, 2019–2024)",
+  "doc": "chat-control",
+  "docTitle": "Chat Control overview",
+  "kind": "change",
+  "added": 7,
+  "removed": 6
+ },
+ {
+  "id": "2026-12-02-eu-parliament-csar-train",
+  "date": "2026-12-02",
+  "slug": "eu-parliament",
+  "company": "European Parliament",
+  "doc": "csar-train",
+  "docTitle": "Legislative train: combating child sexual abuse online",
+  "kind": "change",
+  "added": 3,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-02-microsoft-eu-reports",
+  "date": "2026-12-02",
+  "slug": "microsoft",
+  "company": "Microsoft (Outlook, Teams)",
+  "doc": "eu-reports",
+  "docTitle": "EU jurisdictional transparency reports",
+  "kind": "change",
+  "added": 5,
+  "removed": 93
+ },
+ {
+  "id": "2026-12-02-tiktok-privacy",
+  "date": "2026-12-02",
+  "slug": "tiktok",
+  "company": "TikTok",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy (EEA)",
+  "kind": "change",
+  "added": 4,
+  "removed": 0
+ },
+ {
+  "id": "2026-12-02-tuta-privacy",
+  "date": "2026-12-02",
+  "slug": "tuta",
+  "company": "Tuta (Tutanota)",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 1,
+  "removed": 1
+ },
+ {
   "id": "2026-11-30-breyer-chat-control",
   "date": "2026-11-30",
   "slug": "breyer",

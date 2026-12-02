@@ -3,14 +3,14 @@
  "documents": [
   {
    "doc": "csar-train",
-   "chars": 17934
+   "chars": 18003
   },
   {
    "doc": "derogation-procedure",
    "chars": 6589
   }
  ],
- "totalChars": 24523,
+ "totalChars": 24592,
  "terms": [
   {
    "group": "eu",

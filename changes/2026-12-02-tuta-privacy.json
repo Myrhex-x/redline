@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-02-tuta-privacy",
+ "date": "2026-12-02",
+ "slug": "tuta",
+ "doc": "privacy",
+ "hunks": [
+  {
+   "header": "@@ -106,7 +106,7 @@ We use technical analysis options very sparingly and only if you have consented",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Our goal is to improve the user interface and the handling of Tuta. For this it is necessary to identify the places in Tuta that do not yet work perfectly."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "If you have given consent in advance, your anonymized usage data will be sent to our servers. For this purpose, we generate and store a random ID on your device, which is shared by all accounts logged in on this device. This ID is sent along wih the usage test data to the server in case usage statistics are performed for the function used in the client. The anonymized usage data is stored by us in such a way that no conclusion can be drawn about the user. The usage statistics can refer to the following data, for example:"
+    },
+    {
+     "t": "+",
+     "s": "If you have given consent in advance, your anonymized usage data will be sent to our servers. For this purpose, we generate and store a random ID on your device, which is shared by all accounts logged in on this device. This ID is sent along with the usage test data to the server in case usage statistics are performed for the function used in the client. The anonymized usage data is stored by us in such a way that no conclusion can be drawn about the user. The usage statistics can refer to the following data, for example:"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "sequence of certain actions"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

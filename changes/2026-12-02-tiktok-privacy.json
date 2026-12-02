@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-02-tiktok-privacy",
+ "date": "2026-12-02",
+ "slug": "tiktok",
+ "doc": "privacy",
+ "hunks": [
+  {
+   "header": "@@ -248,3 +248,7 @@ You can also contact us at the following postal address.",
+   "lines": [
+    {
+     "t": " ",
+     "s": "For users in the European Economic Area and Switzerland : TikTok Technology Limited, 10 Earlsfort Terrace, Dublin, D02 T380, Ireland."
+    },
+    {
+     "t": " ",
+     "s": "For users in Switzerland, our appointed representative is: TikTok Switzerland GmbH, Talacker 41, 8001, Zürich, Switzerland."
+    },
+    {
+     "t": " ",
+     "s": "For users in the United Kingdom : TikTok Information Technologies UK Limited, Kaleidoscope, 4 Lindsey Street, London, EC1A 9HP, United Kingdom."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://sf16-website-login.neutral.ttwstatic.com/obj/tiktok_web_login_static/slardar/fe/sdk-web/browser.sg.js\",\"domain\":\"https://mon-i18n.tiktokv.com\",\"pluginPathPrefix\":\"https://sf16-website-login.neutral.ttwstatic.com/obj/tiktok_web_login_static/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+    },
+    {
+     "t": "+",
+     "s": "{\"region\":\"US-EASTRED\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+    },
+    {
+     "t": "+",
+     "s": "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

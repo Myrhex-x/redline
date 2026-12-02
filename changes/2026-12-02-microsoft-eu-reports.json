@@ -1,0 +1,658 @@
+{
+ "id": "2026-12-02-microsoft-eu-reports",
+ "date": "2026-12-02",
+ "slug": "microsoft",
+ "doc": "eu-reports",
+ "hunks": [
+  {
+   "header": "@@ -1,30 +1,9 @@",
+   "lines": [
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Skip to main content"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Digital Safety"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Policies"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Overview"
+    },
+    {
+     "t": "-",
+     "s": "Content detection"
+    },
+    {
+     "t": "-",
+     "s": "Content review"
+    },
+    {
+     "t": "-",
+     "s": "Reviewer training"
+    },
+    {
+     "t": "-",
+     "s": "Content removal"
+    },
+    {
+     "t": "-",
+     "s": "Account suspension"
+    },
+    {
+     "t": "-",
+     "s": "Appeals"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Transparency reports"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Resources"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Report a concern"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Jurisdictional reports"
+    },
+    {
+     "t": " ",
+     "s": "Some governments ask service providers to regularly report information on items or topics."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Report collections"
+    },
+    {
+     "t": " ",
+     "s": "EU Regulation 2021/784 Terrorist Content Regulation (TCR) Transparency Report"
+    },
+    {
+     "t": " ",
+     "s": "The TCR is a regulation of the European Parliament and of the Council of the EU addressing of terrorist content online. Microsoft is committed to enabling the swift removal of terrorist content online and to providing insight into actions we’ve taken against Terrorist Content."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "2025 Microsoft Transparency Report – EU Terrorist Content Regulation Report"
+    },
+    {
+     "t": " ",
+     "s": "2024 Microsoft Transparency Report – EU Terrorist Content Regulation Report"
+    },
+    {
+     "t": " ",
+     "s": "2023 Microsoft Transparency Report – EU Terrorist Content Regulation Report"
+    }
+   ]
+  },
+  {
+   "header": "@@ -32,7 +11,6 @@ The TCR is a regulation of the European Parliament and of the Council of the EU",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "EU Regulation 2021/1232"
+    },
+    {
+     "t": " ",
+     "s": "Regulation (EU) 2021/1232 is a regulation of the European Parliament and of the Council of the EU on a temporary derogation from certain provisions of Directive 2002/58/EC concerning the use of technologies by providers of number-independent interpersonal communications services for the processing of personal and other data for the purpose of combating online child sexual abuse. In scope electronic communication service providers are required to publish an annual transparency report on the processing of personal data under this regulation. This report provides insight into the use of technologies for the purpose of combating online child sexual abuse in the European Union and reporting such content to the National Center for Missing and Exploited Children (NCMEC)."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (GroupMe)"
+    },
+    {
+     "t": " ",
+     "s": "2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (Outlook)"
+    },
+    {
+     "t": " ",
+     "s": "2025 Microsoft Transparency Report – EU CSAM Interim Regulation Report (Skype)"
+    }
+   ]
+  },
+  {
+   "header": "@@ -43,13 +21,11 @@ Regulation (EU) 2021/1232 is a regulation of the European Parliament and of the",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "EU Digital Services Act (DSA) Transparency Reports"
+    },
+    {
+     "t": " ",
+     "s": "The DSA is a regulation of the European Parliament and of the Council of the EU on a single market for digital services and amending Directive 2000/31/EC. These reports are prepared annually, beginning in February 2024, pursuant to the requirements of the EU Digital Services Act (DSA). This does not include reports from designated \"Very Large\" services."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "2025 EU Digital Services Act (DSA) Transparency Reports"
+    },
+    {
+     "t": " ",
+     "s": "2024 EU Digital Services Act (DSA) Transparency Reports"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Bing EU Digital Services Act (DSA) Transparency Report"
+    },
+    {
+     "t": " ",
+     "s": "The DSA is a regulation of the European Parliament and of the Council of the EU on a single market for digital services and amending Directive 2000/31/EC. On April 25, 2023, the European Commission designated Bing as a Very Large Online Search Engine under DSA Article 33(4). This report is prepared semi-annually, beginning in October 2023, pursuant to the requirements of the EU Digital Services Act (DSA)."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "August 2026 Microsoft Bing Transparency Report – EU Digital Services Act Report"
+    },
+    {
+     "t": " ",
+     "s": "February 2026 Microsoft Bing Transparency Report - Updated – EU Digital Services Act Report"
+    },
+    {
+     "t": " ",
+     "s": "February 2026 Microsoft Bing Transparency Report – EU Digital Services Act Report"
+    }
+   ]
+  },
+  {
+   "header": "@@ -61,36 +37,34 @@ October 2023 Microsoft Bing Transparency Report – EU Digital Services Act Repo",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Bing EU Digital Services Act (DSA) Systemic Risk Assessment Report"
+    },
+    {
+     "t": " ",
+     "s": "The DSA is a regulation of the European Parliament and of the Council of the EU on a single market for digital services and amending Directive 2000/31/EC. On April 25, 2023, the European Commission designated Bing as a Very Large Online Search Engine under DSA Article 33(4). This report is prepared annually, beginning in August 2023, pursuant to the requirements of the EU Digital Services Act (DSA)."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "August 2026 Microsoft Bing Systemic Risk Assessment Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": "August 2025 Microsoft Bing Systemic Risk Assessment Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": "August 2024 Microsoft Bing Systemic Risk Assessment Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": "August 2023 Microsoft Bing Systemic Risk Assessment Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Bing EU Digital Services Act (DSA) Audit Report"
+    },
+    {
+     "t": " ",
+     "s": "The DSA is a regulation of the European Parliament and of the Council of the EU on a single market for digital services and amending Directive 2000/31/EC. On April 25, 2023, the European Commission designated Bing as a Very Large Online Search Engine under DSA Article 33(4). This report is issued by Bing’s independent auditor pursuant to the requirements of the EU Digital Services Act (DSA) and Commission Delegated Regulation (EU) 2024/436."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "August 2026 Microsoft Bing Audit Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": "August 2025 Microsoft Bing Audit Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": "August 2024 Microsoft Bing Audit Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Bing EU Digital Services Act (DSA) Audit Implementation Report"
+    },
+    {
+     "t": " ",
+     "s": "The DSA is a regulation of the European Parliament and of the Council of the EU on a single market for digital services and amending Directive 2000/31/EC. On April 25, 2023, the European Commission designated Bing as a Very Large Online Search Engine under DSA Article 33(4). Where applicable, Bing adopts an Audit Implementation Report in response to the operational recommendations of its independent auditor pursuant to the requirements of the EU Digital Services Act (DSA) and Commission Delegated Regulation (EU) 2024/436."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "September 2026 Microsoft Bing Audit Implementation Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": "September 2025 Microsoft Bing Audit Implementation Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": "September 2024 Microsoft Bing Audit Implementation Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "EU Digital Services Act (DSA) Code of Conduct on Countering Illegal Hate Speech Online +"
+    },
+    {
+     "t": " ",
+     "s": "The EU Code of Conduct on Countering Hateful Conduct Online (the “Code”) is a framework supported by the European Commission to address illegal hate speech online. This report is aligned with Regulation (EU) 2022/2065 (Digital Services Act) and outlines Microsoft’s implementation of the Code, including notice handling and enforcement practices."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "CY2025 EU DSA Code of Conduct Hate Speech"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Brazil ECA Digital Transparency Report"
+    },
+    {
+     "t": " ",
+     "s": "Brazil's Digital Statute for Children and Adolescents (ECA Digital) was established by Law No. 15,211 of 2025 and regulated by Decree No. 12,880 of 2026. The law requires providers to publish semi-annual transparency reports on complaint channels, content and account moderation measures and amounts, child safety mechanisms, parental consent verification, and details of the methods used and the presentation of the results of risk assessments and management of risk to the safety and health of children and adolescents."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "CY2026 H1 Brazil ECA Digital Transparency Report"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "India Monthly Report under the Information Technology (Intermediary Guidelines and Digital Ethics Code) Rules, 2021"
+    },
+    {
+     "t": " ",
+     "s": "Microsoft publishes monthly transparency reports on complaints received from users in India and the actions taken thereon, as well the number of content actioned in pursuance to proactive monitoring across Microsoft’s services that are classified as “Significant Social Media Intermediaries” (“SSMIs”)."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "September 2026 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": " ",
+     "s": "August 2026 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": " ",
+     "s": "July 2026 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": " ",
+     "s": "June 2026 - India Intermediary Guidelines Report"
+    }
+   ]
+  },
+  {
+   "header": "@@ -126,65 +100,3 @@ May 2024 - India Intermediary Guidelines Report",
+   "lines": [
+    {
+     "t": " ",
+     "s": "April 2024 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": " ",
+     "s": "March 2024 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": " ",
+     "s": "February 2024 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Surface Book 3"
+    },
+    {
+     "t": "-",
+     "s": "Surface Pro"
+    },
+    {
+     "t": "-",
+     "s": "Explore Copilot"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft 365"
+    },
+    {
+     "t": "-",
+     "s": "Windows 11 apps"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Account profile"
+    },
+    {
+     "t": "-",
+     "s": "Download Center"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Store Support"
+    },
+    {
+     "t": "-",
+     "s": "Extended holiday returns"
+    },
+    {
+     "t": "-",
+     "s": "Order tracking"
+    },
+    {
+     "t": "-",
+     "s": "Support"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Microsoft in education"
+    },
+    {
+     "t": "-",
+     "s": "Devices for education"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Teams for Education"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft 365 Education"
+    },
+    {
+     "t": "-",
+     "s": "Office Education"
+    },
+    {
+     "t": "-",
+     "s": "Educator training and development"
+    },
+    {
+     "t": "-",
+     "s": "Deals for students and parents"
+    },
+    {
+     "t": "-",
+     "s": "Azure for students"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Microsoft AI"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Security"
+    },
+    {
+     "t": "-",
+     "s": "Azure"
+    },
+    {
+     "t": "-",
+     "s": "Dynamics 365"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft 365"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Advertising"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Copilot"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Teams"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Developer"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Learn"
+    },
+    {
+     "t": "-",
+     "s": "Support for AI marketplace apps"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Tech Community"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Marketplace"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft Power Platform"
+    },
+    {
+     "t": "-",
+     "s": "Software companies"
+    },
+    {
+     "t": "-",
+     "s": "Visual Studio"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Careers"
+    },
+    {
+     "t": "-",
+     "s": "About Microsoft"
+    },
+    {
+     "t": "-",
+     "s": "Company news"
+    },
+    {
+     "t": "-",
+     "s": "Privacy at Microsoft"
+    },
+    {
+     "t": "-",
+     "s": "Investors"
+    },
+    {
+     "t": "-",
+     "s": "Diversity and inclusion"
+    },
+    {
+     "t": "-",
+     "s": "Accessibility"
+    },
+    {
+     "t": "-",
+     "s": "Sustainability"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "English (WW)"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Your Privacy Choices"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Consumer Health Privacy"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Contact Microsoft"
+    },
+    {
+     "t": "-",
+     "s": "Privacy"
+    },
+    {
+     "t": "-",
+     "s": "Manage cookies"
+    },
+    {
+     "t": "-",
+     "s": "Terms of use"
+    },
+    {
+     "t": "-",
+     "s": "Trademarks"
+    },
+    {
+     "t": "-",
+     "s": "About our ads"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
