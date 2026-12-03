@@ -3,10 +3,10 @@
  "documents": [
   {
    "doc": "chat-control",
-   "chars": 77081
+   "chars": 79319
   }
  ],
- "totalChars": 77081,
+ "totalChars": 79319,
  "terms": [
   {
    "group": "eu",
@@ -44,7 +44,7 @@
    "group": "eu",
    "label": "Chat Control / Chatkontrolle",
    "pattern": "chat[\\s-]?control|chatkontrolle",
-   "count": 171,
+   "count": 172,
    "samples": [
     {
      "doc": "chat-control",
@@ -170,7 +170,7 @@
    "group": "scan",
    "label": "scan / scanning / gescannt",
    "pattern": "\\bscan(?:s|ned|ning)?\\b|gescannt|scannen",
-   "count": 32,
+   "count": 44,
    "samples": [
     {
      "doc": "chat-control",
@@ -178,11 +178,11 @@
     },
     {
      "doc": "chat-control",
-     "quote": "…ropose to make the interim “Chat Control 1.0” regulation permanent, which currently allows for voluntary mass scanning until 2028. While the mandate of the European Parliament is to replace indiscriminate Chat Control with detec…"
+     "quote": "…voluntary” Chat Control (own-initiative searches by providers in non-public content) Providers may choose to scan non-public content (including messenger chats and non-public hosted content). Indiscriminate scanning: Allow…"
     },
     {
      "doc": "chat-control",
-     "quote": "…sexting, while 75% of all flagged chats are not actionable . We cannot accept a deal unless this failed mass-scanning regime is fully phased out and replaced. Take action As we enter the final round of negotiations, we must e…"
+     "quote": "…choose to scan non-public content (including messenger chats and non-public hosted content). Indiscriminate scanning: Allows providers to scan their entire service without limiting the scanning to individual criminal suspects…"
     }
    ]
   },

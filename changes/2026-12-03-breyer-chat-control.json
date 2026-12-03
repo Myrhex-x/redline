@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-03-breyer-chat-control",
+ "date": "2026-12-03",
+ "slug": "breyer",
+ "doc": "chat-control",
+ "hunks": [
+  {
+   "header": "@@ -141,9 +141,33 @@ Take action to stop Chat Control",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "The final content of the Chat Control 2.0 regulation is currently being negotiated behind closed doors. A potentially final and decisive trilogue will take place on Tuesday, 8 December. EU negotiators are under immense pressure to force a “dirty deal” that would permanently normalize mass surveillance across Europe."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "The “Voluntary” Loophole (Chat Control 1.0)"
+    },
+    {
+     "t": "+",
+     "s": "This is what Council (EU governments) are proposing in the trilogue:"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Council will likely propose to make the interim “Chat Control 1.0” regulation permanent, which currently allows for voluntary mass scanning until 2028. While the mandate of the European Parliament is to replace indiscriminate Chat Control with detection court orders targeting specific suspects, there is a severe risk that negotiators could instead compromise on keeping “Chat Control 1.0” as a parallel loophole. This system is a proven disaster : German police data shows that over half of investigations target minors themselves for consensual sexting, while 75% of all flagged chats are not actionable . We cannot accept a deal unless this failed mass-scanning regime is fully phased out and replaced."
+    },
+    {
+     "t": "+",
+     "s": "Permanent “voluntary” Chat Control (own-initiative searches by providers in non-public content)"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Providers may choose to scan non-public content (including messenger chats and non-public hosted content)."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Indiscriminate scanning: Allows providers to scan their entire service without limiting the scanning to individual criminal suspects identified by a judicial authority."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Permanent voluntary Chat Control: The proposal would make permanent what the Chat Control 1.0 interim regulation allows only until 2028."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Undermining Secure Encryption: End-to-end encrypted services are currently not permitted to scan content. Council doesn’t want to rule out client-side scanning (scanning messages directly on the user’s phone before encryption)."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "This system is a proven disaster : German police data shows that over half of investigations target minors themselves for consensual sexting, while 75% of all flagged chats are not actionable . We cannot accept a deal unless this failed mass-scanning regime is fully phased out and replaced."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Introducing “mandatory” Chat Control (detection orders in non-public content)"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Administrative authorities can order communications and hosting service providers to scan non-public content (including messenger chats and e-mails)."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Mass surveillance without a specific suspect: Weak legal thresholds so that orders to intercept private messages are not limited to users suspected of a crime."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "AI-based classification: Chat Control can be imposed beyond the purpose of searching for known illegal images to AI-powered image analysis for “suspected content”, risking even more massive false positives on innocent private conversations."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "No court order required: Grants non-judicial administrative agencies the power to order the interception of private communications without approval from a court."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Destruction of Secure Encryption on WhatsApp etc.: End-to-end encrypted services are currently not permitted to scan content. Council doesn’t want to rule out client-side scanning (scanning messages directly on the user’s phone before encryption). This means secure messenger services like WhatsApp could be forced to build surveillance backdoors into their apps, effectively making all private messages insecure."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "For the first time, an “independent administrative authority” (without a court order) could force providers to bulk scan private messages for up to 24 months at a time. European email and chat providers, which have so far refrained from scanning private communications, could be forced to search all user messages. Furthermore, US providers currently refraining from deploying the most unreliable technologies could be forced to use error-prone AI algorithms to analyse “unknown” visuals for indications of potentially illegal content. The EU Commission estimates that mandatory “detection orders” will boost the number of reported (true and false) communications by 354% ."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Take action"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

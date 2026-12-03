@@ -1,0 +1,1396 @@
+{
+ "id": "2026-12-03-eu-commission-csa-policy",
+ "date": "2026-12-03",
+ "slug": "eu-commission",
+ "doc": "csa-policy",
+ "hunks": [
+  {
+   "header": "@@ -40,7 +40,7 @@ Migration and Home Affairs",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Menu Back"
+    },
+    {
+     "t": " ",
+     "s": "Home"
+    },
+    {
+     "t": "-",
+     "s": "Migration and asylum Migration and asylum The European Commission develops and oversees common EU policy in the area of migration and asylum. This includes: the EU asylum system, legal migration, irregular migration and return, migration management in the Member States, migrant integration and statistics on migration to Europe."
+    },
+    {
+     "t": "+",
+     "s": "Migration and asylum Migration and asylum The Commission develops and oversees the implementation of common EU policy on migration and asylum, covering the EU asylum system, prevention of irregular migration and migrant smuggling, return and readmission, legal migration, migrant integration, and migration management in EU Member States."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Asylum in the EU Determining the Member State responsible for an asylum application"
+    },
+    {
+     "t": " ",
+     "s": "Reception conditions"
+    }
+   ]
+  },
+  {
+   "header": "@@ -49,315 +49,13 @@ Who qualifies for international protection",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "See all"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "EU Immigration Portal Highly-qualified worker in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Austria"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Spain"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Student in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Student in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Student in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Student in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Slovakia"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Slovenia"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Spain"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in France"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Employed worker in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Family member in France"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Sweden"
+    },
+    {
+     "t": "-",
+     "s": "Family member in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Family member in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in France"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Highly-qualified worker in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Finland"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in France"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Germany"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Greece"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Italy"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Malta"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Poland"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in Romania"
+    },
+    {
+     "t": "-",
+     "s": "International service provider in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in France"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Intra-corporate transferee (ICT) in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in France"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in France"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Seasonal worker in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in France"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Self-employed worker in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Student in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Student in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Student in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Student in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Student in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Student in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Student in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Student in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Student in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Student in France"
+    },
+    {
+     "t": "-",
+     "s": "Student in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Researcher in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Student in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Student in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Student in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Student in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Student in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Student in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Student in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Student in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Student in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Student in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Student in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Student in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in France"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Trainee in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Belgium"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Austria"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Bulgaria"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Croatia"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Cyprus"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Czechia"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Denmark"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Estonia"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Finland"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in France"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Germany"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Greece"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Hungary"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Ireland"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Italy"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Latvia"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Lithuania"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Luxembourg"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Malta"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Poland"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Portugal"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in Romania"
+    },
+    {
+     "t": "-",
+     "s": "Volunteer in the Netherlands"
+    },
+    {
+     "t": "-",
+     "s": "Who does what?"
+    },
+    {
+     "t": "-",
+     "s": "What category do I fit into?"
+    },
+    {
+     "t": "-",
+     "s": "Already in the EU?"
+    },
+    {
+     "t": "-",
+     "s": "What should I avoid?"
+    },
+    {
+     "t": "-",
+     "s": "EU Blue Card"
+    },
+    {
+     "t": "+",
+     "s": "Preventing illegal migration and migrant smuggling EU legal framework to prevent illegal migration and disrupt migrant smuggling"
+    },
+    {
+     "t": "+",
+     "s": "Operational actions to prevent illegal migration and disrupt migrant smuggling"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "See all"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Irregular migration and return An effective, firm and fair EU return and readmission policy"
+    },
+    {
+     "t": "-",
+     "s": "International Conference on a Global Alliance to Counter Migrant Smuggling"
+    },
+    {
+     "t": "-",
+     "s": "Migrant smuggling"
+    },
+    {
+     "t": "-",
+     "s": "The EU Return Coordinator"
+    },
+    {
+     "t": "-",
+     "s": "2025 International Conference of the Global Alliance to Counter Migrant Smuggling"
+    },
+    {
+     "t": "+",
+     "s": "Return and readmission of irregular migrants Common European System for Returns"
+    },
+    {
+     "t": "+",
+     "s": "Cooperation with non-EU countries on readmission of irregular migrants"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "See all"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -385,16 +83,6 @@ Welcoming displaced people from Ukraine",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "See all"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Pact on Migration and Asylum First Annual Migration Management Cycle"
+    },
+    {
+     "t": "-",
+     "s": "Second Annual Migration Management Cycle"
+    },
+    {
+     "t": "-",
+     "s": "Legislative files in a nutshell"
+    },
+    {
+     "t": "-",
+     "s": "Implementing the Pact on Migration and Asylum"
+    },
+    {
+     "t": "-",
+     "s": "Questions and answers on the Pact on Migration and Asylum"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "See all"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Statistics on migration to Europe"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Discover more"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Schengen Schengen Schengen guarantees free movement to more than 450 million EU citizens, along with non-EU nationals living in the EU or visiting the EU as tourists, exchange students or for business purposes, anyone legally present in the EU."
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
