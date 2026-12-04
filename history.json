@@ -1,5 +1,38 @@
 [
  {
+  "id": "2026-12-04-element-privacy",
+  "date": "2026-12-04",
+  "slug": "element",
+  "company": "Element (Matrix)",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 124,
+  "removed": 98
+ },
+ {
+  "id": "2026-12-04-microsoft-eu-reports",
+  "date": "2026-12-04",
+  "slug": "microsoft",
+  "company": "Microsoft (Outlook, Teams)",
+  "doc": "eu-reports",
+  "docTitle": "EU jurisdictional transparency reports",
+  "kind": "change",
+  "added": 6,
+  "removed": 0
+ },
+ {
+  "id": "2026-12-04-zoom-privacy",
+  "date": "2026-12-04",
+  "slug": "zoom",
+  "company": "Zoom",
+  "doc": "privacy",
+  "docTitle": "Privacy Statement",
+  "kind": "change",
+  "added": 47,
+  "removed": 13
+ },
+ {
   "id": "2026-12-03-breyer-chat-control",
   "date": "2026-12-03",
   "slug": "breyer",

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-04-microsoft-eu-reports",
+ "date": "2026-12-04",
+ "slug": "microsoft",
+ "doc": "eu-reports",
+ "hunks": [
+  {
+   "header": "@@ -54,6 +54,11 @@ September 2026 Microsoft Bing Audit Implementation Report - EU Digital Services",
+   "lines": [
+    {
+     "t": " ",
+     "s": "September 2025 Microsoft Bing Audit Implementation Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": "September 2024 Microsoft Bing Audit Implementation Report - EU Digital Services Act"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Bing's UK Online Safety Act Risk Assessment Summary"
+    },
+    {
+     "t": "+",
+     "s": "Bing publishes summaries of the findings of its most recent illegal content and children's risk assessments, pursuant to the requirements of the UK Online Safety Act (OSA)"
+    },
+    {
+     "t": "+",
+     "s": "November 2026 Microsoft Bing Illegal Content Risk Assessment Summary - UK Online Safety Act"
+    },
+    {
+     "t": "+",
+     "s": "November 2026 Microsoft Bing Children's Risk Assessment Summary - UK Online Safety Act"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "EU Digital Services Act (DSA) Code of Conduct on Countering Illegal Hate Speech Online +"
+    },
+    {
+     "t": " ",
+     "s": "The EU Code of Conduct on Countering Hateful Conduct Online (the “Code”) is a framework supported by the European Commission to address illegal hate speech online. This report is aligned with Regulation (EU) 2022/2065 (Digital Services Act) and outlines Microsoft’s implementation of the Code, including notice handling and enforcement practices."
+    },
+    {
+     "t": " ",
+     "s": "CY2025 EU DSA Code of Conduct Hate Speech"
+    }
+   ]
+  },
+  {
+   "header": "@@ -64,6 +69,7 @@ CY2026 H1 Brazil ECA Digital Transparency Report",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "India Monthly Report under the Information Technology (Intermediary Guidelines and Digital Ethics Code) Rules, 2021"
+    },
+    {
+     "t": " ",
+     "s": "Microsoft publishes monthly transparency reports on complaints received from users in India and the actions taken thereon, as well the number of content actioned in pursuance to proactive monitoring across Microsoft’s services that are classified as “Significant Social Media Intermediaries” (“SSMIs”)."
+    },
+    {
+     "t": "+",
+     "s": "October 2026 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": " ",
+     "s": "September 2026 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": " ",
+     "s": "August 2026 - India Intermediary Guidelines Report"
+    },
+    {
+     "t": " ",
+     "s": "July 2026 - India Intermediary Guidelines Report"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

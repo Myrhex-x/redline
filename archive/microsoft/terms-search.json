@@ -3,7 +3,7 @@
  "documents": [
   {
    "doc": "eu-reports",
-   "chars": 9350
+   "chars": 9806
   },
   {
    "doc": "photodna",
@@ -18,7 +18,7 @@
    "chars": 212749
   }
  ],
- "totalChars": 229757,
+ "totalChars": 230213,
  "terms": [
   {
    "group": "eu",

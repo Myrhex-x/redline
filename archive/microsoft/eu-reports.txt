@@ -54,6 +54,11 @@ September 2026 Microsoft Bing Audit Implementation Report - EU Digital Services 
 September 2025 Microsoft Bing Audit Implementation Report - EU Digital Services Act
 September 2024 Microsoft Bing Audit Implementation Report - EU Digital Services Act
 
+Bing's UK Online Safety Act Risk Assessment Summary
+Bing publishes summaries of the findings of its most recent illegal content and children's risk assessments, pursuant to the requirements of the UK Online Safety Act (OSA)
+November 2026 Microsoft Bing Illegal Content Risk Assessment Summary - UK Online Safety Act
+November 2026 Microsoft Bing Children's Risk Assessment Summary - UK Online Safety Act
+
 EU Digital Services Act (DSA) Code of Conduct on Countering Illegal Hate Speech Online +
 The EU Code of Conduct on Countering Hateful Conduct Online (the “Code”) is a framework supported by the European Commission to address illegal hate speech online. This report is aligned with Regulation (EU) 2022/2065 (Digital Services Act) and outlines Microsoft’s implementation of the Code, including notice handling and enforcement practices.
 CY2025 EU DSA Code of Conduct Hate Speech
@@ -64,6 +69,7 @@ CY2026 H1 Brazil ECA Digital Transparency Report
 
 India Monthly Report under the Information Technology (Intermediary Guidelines and Digital Ethics Code) Rules, 2021
 Microsoft publishes monthly transparency reports on complaints received from users in India and the actions taken thereon, as well the number of content actioned in pursuance to proactive monitoring across Microsoft’s services that are classified as “Significant Social Media Intermediaries” (“SSMIs”).
+October 2026 - India Intermediary Guidelines Report
 September 2026 - India Intermediary Guidelines Report
 August 2026 - India Intermediary Guidelines Report
 July 2026 - India Intermediary Guidelines Report

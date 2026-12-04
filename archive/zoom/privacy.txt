@@ -45,7 +45,7 @@ Italiano
 한국어
 Nederlands
 Polski
-Português
+Português (Brasil)
 Русский
 Svenska
 Türkçe
@@ -134,7 +134,7 @@ My Notes Meetings ZoomMate Rooms Phone Canvas Contact Center CX Insights Bonsai 
 Zoom Workplace Zoom Workplace
 Collaboration tools in an AI-first work platform. Learn more
 Communication
-Meetings Chat Phone Mail & Calendar Scheduler
+Meetings Chat Phone AI Receptionist Mail & Calendar Scheduler
 Productivity
 Canvas Whiteboard Clips Hub Video Management
 Spaces
@@ -170,7 +170,7 @@ Zoom Marketplace MCP Realtime Media Streams APIs Zoom Apps Meeting SDK
 
 Apps and Integrations Apps and Integrations
 Get more done wherever you work. Learn more
-Microsoft ServiceNow Google Oracle Salesforce Atlassian Explore thousands of possibilities on the Zoom Marketplace.
+Microsoft ServiceNow Google Oracle Salesforce Atlassian ChatGPT Claude Explore thousands of possibilities on the Zoom Marketplace.
 
 Download on the
 
@@ -210,7 +210,7 @@ Partner Solutions Find a Partner Become a Partner Partner Portal Partner Learnin
 
 Select a language
 
-Deutsch English Español Français Indonesia Italiano 日本語 한국어 Nederlands Polski Português Русский Svenska Türkçe Tiếng Việt 中文（简体，中国） 中文（繁體，台灣）
+Deutsch English Español Français Indonesia Italiano 日本語 한국어 Nederlands Polski Português (Brasil) Русский Svenska Türkçe Tiếng Việt 中文（简体，中国） 中文（繁體，台灣）
 
 Install on desktop
 
@@ -604,7 +604,7 @@ Nederlands
 
 Polski
 
-Português
+Português (Brasil)
 
 Русский
 
@@ -629,6 +629,46 @@ Euro €
 Get in touch
 
 +1.888.799.9666
+
+Products Products
+
+Zoom Workplace
+
+Meetings Meetings
+
+Phone Phone
+
+AI Receptionist AI Receptionist
+
+Chat Chat
+
+Spaces Spaces
+
+Whiteboard Whiteboard
+
+Scheduler Scheduler
+
+Zoom CX & GTM
+
+Contact Center Contact Center
+
+Virtual Agent Virtual Agent
+
+Webinars & Events Webinars & Events
+
+Revenue Accelerator Revenue Accelerator
+
+AI, Productivity & Platform
+
+ZoomMate ZoomMate
+
+My Notes My Notes
+
+Zoom AI Services Zoom AI Services
+
+AI Productivity AI Productivity
+
+Developer Platform Developer Platform
 
 About
 
@@ -656,13 +696,9 @@ Zoom Cares Zoom Cares
 
 Media Kit
 
-Developer Platform
-
 AI Research AI Research
 
 Zoom Ventures
-
-Zoom Merchandise Store Zoom Merchandise Store
 
 Download
 
@@ -692,7 +728,7 @@ Plans & Pricing
 
 Request a Demo
 
-Webinars and Events Webinars and Events
+Upcoming Webinars Upcoming Webinars
 
 Zoom Experience Center Zoom Experience Center
 
@@ -717,8 +753,6 @@ Feedback
 Contact Us Contact Us
 
 Accessibility
-
-How To Videos
 
 Developer Support
 
@@ -748,7 +782,7 @@ Nederlands
 
 Polski
 
-Português
+Português (Brasil)
 
 Русский
 

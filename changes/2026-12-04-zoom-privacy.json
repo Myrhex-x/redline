@@ -1,0 +1,555 @@
+{
+ "id": "2026-12-04-zoom-privacy",
+ "date": "2026-12-04",
+ "slug": "zoom",
+ "doc": "privacy",
+ "hunks": [
+  {
+   "header": "@@ -45,7 +45,7 @@ Italiano",
+   "lines": [
+    {
+     "t": " ",
+     "s": "한국어"
+    },
+    {
+     "t": " ",
+     "s": "Nederlands"
+    },
+    {
+     "t": " ",
+     "s": "Polski"
+    },
+    {
+     "t": "-",
+     "s": "Português"
+    },
+    {
+     "t": "+",
+     "s": "Português (Brasil)"
+    },
+    {
+     "t": " ",
+     "s": "Русский"
+    },
+    {
+     "t": " ",
+     "s": "Svenska"
+    },
+    {
+     "t": " ",
+     "s": "Türkçe"
+    }
+   ]
+  },
+  {
+   "header": "@@ -134,7 +134,7 @@ My Notes Meetings ZoomMate Rooms Phone Canvas Contact Center CX Insights Bonsai",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Zoom Workplace Zoom Workplace"
+    },
+    {
+     "t": " ",
+     "s": "Collaboration tools in an AI-first work platform. Learn more"
+    },
+    {
+     "t": " ",
+     "s": "Communication"
+    },
+    {
+     "t": "-",
+     "s": "Meetings Chat Phone Mail & Calendar Scheduler"
+    },
+    {
+     "t": "+",
+     "s": "Meetings Chat Phone AI Receptionist Mail & Calendar Scheduler"
+    },
+    {
+     "t": " ",
+     "s": "Productivity"
+    },
+    {
+     "t": " ",
+     "s": "Canvas Whiteboard Clips Hub Video Management"
+    },
+    {
+     "t": " ",
+     "s": "Spaces"
+    }
+   ]
+  },
+  {
+   "header": "@@ -170,7 +170,7 @@ Zoom Marketplace MCP Realtime Media Streams APIs Zoom Apps Meeting SDK",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Apps and Integrations Apps and Integrations"
+    },
+    {
+     "t": " ",
+     "s": "Get more done wherever you work. Learn more"
+    },
+    {
+     "t": "-",
+     "s": "Microsoft ServiceNow Google Oracle Salesforce Atlassian Explore thousands of possibilities on the Zoom Marketplace."
+    },
+    {
+     "t": "+",
+     "s": "Microsoft ServiceNow Google Oracle Salesforce Atlassian ChatGPT Claude Explore thousands of possibilities on the Zoom Marketplace."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Download on the"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -210,7 +210,7 @@ Partner Solutions Find a Partner Become a Partner Partner Portal Partner Learnin",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Select a language"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Deutsch English Español Français Indonesia Italiano 日本語 한국어 Nederlands Polski Português Русский Svenska Türkçe Tiếng Việt 中文（简体，中国） 中文（繁體，台灣）"
+    },
+    {
+     "t": "+",
+     "s": "Deutsch English Español Français Indonesia Italiano 日本語 한국어 Nederlands Polski Português (Brasil) Русский Svenska Türkçe Tiếng Việt 中文（简体，中国） 中文（繁體，台灣）"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Install on desktop"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -604,7 +604,7 @@ Nederlands",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Polski"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Português"
+    },
+    {
+     "t": "+",
+     "s": "Português (Brasil)"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Русский"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -630,6 +630,46 @@ Get in touch",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "+1.888.799.9666"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Products Products"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Zoom Workplace"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Meetings Meetings"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Phone Phone"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "AI Receptionist AI Receptionist"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Chat Chat"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Spaces Spaces"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Whiteboard Whiteboard"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Scheduler Scheduler"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Zoom CX & GTM"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Contact Center Contact Center"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Virtual Agent Virtual Agent"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Webinars & Events Webinars & Events"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Revenue Accelerator Revenue Accelerator"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "AI, Productivity & Platform"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "ZoomMate ZoomMate"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "My Notes My Notes"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Zoom AI Services Zoom AI Services"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "AI Productivity AI Productivity"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Developer Platform Developer Platform"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "About"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Zoom Blog Zoom Blog"
+    }
+   ]
+  },
+  {
+   "header": "@@ -656,14 +696,10 @@ Zoom Cares Zoom Cares",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Media Kit"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Developer Platform"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "AI Research AI Research"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Zoom Ventures"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Zoom Merchandise Store Zoom Merchandise Store"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Download"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Zoom Workplace App Zoom Workplace App"
+    }
+   ]
+  },
+  {
+   "header": "@@ -692,7 +728,7 @@ Plans & Pricing",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Request a Demo"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Webinars and Events Webinars and Events"
+    },
+    {
+     "t": "+",
+     "s": "Upcoming Webinars Upcoming Webinars"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Zoom Experience Center Zoom Experience Center"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -718,8 +754,6 @@ Contact Us Contact Us",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Accessibility"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "How To Videos"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Developer Support"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Privacy, Security, Legal Policies, and Modern Slavery Act Transparency Statement"
+    }
+   ]
+  },
+  {
+   "header": "@@ -748,7 +782,7 @@ Nederlands",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Polski"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Português"
+    },
+    {
+     "t": "+",
+     "s": "Português (Brasil)"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Русский"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
