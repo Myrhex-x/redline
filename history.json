@@ -1,5 +1,106 @@
 [
  {
+  "id": "2026-12-07-gmx-privacy-de",
+  "date": "2026-12-07",
+  "slug": "gmx",
+  "company": "GMX (1&1 Mail)",
+  "doc": "privacy-de",
+  "docTitle": "Datenschutzhinweise (German, full)",
+  "kind": "change",
+  "added": 20,
+  "removed": 0
+ },
+ {
+  "id": "2026-12-07-meta-privacy",
+  "date": "2026-12-07",
+  "slug": "meta",
+  "company": "Meta (Facebook, Instagram, Messenger)",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 234,
+  "removed": 144
+ },
+ {
+  "id": "2026-12-07-slack-compliance",
+  "date": "2026-12-07",
+  "slug": "slack",
+  "company": "Slack",
+  "doc": "compliance",
+  "docTitle": "Trust: Compliance",
+  "kind": "change",
+  "added": 4,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-07-slack-privacy",
+  "date": "2026-12-07",
+  "slug": "slack",
+  "company": "Slack",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 4,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-07-slack-security",
+  "date": "2026-12-07",
+  "slug": "slack",
+  "company": "Slack",
+  "doc": "security",
+  "docTitle": "Security",
+  "kind": "change",
+  "added": 4,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-07-threema-privacy",
+  "date": "2026-12-07",
+  "slug": "threema",
+  "company": "Threema",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 2,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-07-threema-security",
+  "date": "2026-12-07",
+  "slug": "threema",
+  "company": "Threema",
+  "doc": "security",
+  "docTitle": "Security page",
+  "kind": "change",
+  "added": 2,
+  "removed": 4
+ },
+ {
+  "id": "2026-12-07-tiktok-privacy",
+  "date": "2026-12-07",
+  "slug": "tiktok",
+  "company": "TikTok",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy (EEA)",
+  "kind": "change",
+  "added": 1,
+  "removed": 0,
+  "minor": true,
+  "minorReason": "no changed lines"
+ },
+ {
+  "id": "2026-12-07-zoom-privacy",
+  "date": "2026-12-07",
+  "slug": "zoom",
+  "company": "Zoom",
+  "doc": "privacy",
+  "docTitle": "Privacy Statement",
+  "kind": "change",
+  "added": 28,
+  "removed": 16
+ },
+ {
   "id": "2026-12-04-element-privacy",
   "date": "2026-12-04",
   "slug": "element",

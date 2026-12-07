@@ -238,9 +238,9 @@ Partner Finder
 
 Blog
 
-What’s behind the current wave of cyberattacks?
+Threema Apps Shine in External Audit
 
-Privacy Tips from the Threema Team – Part 1
+Notifications for Emoji Reactions
 
 Blog
 
@@ -291,8 +291,6 @@ Español
 Why Threema?
 
 Security
-
-Threema Apps Shine in External Security Audit 🚀 Learn more
 
 Zero-Knowledge Security and Legal Compliance
 

@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-07-gmx-privacy-de",
+ "date": "2026-12-07",
+ "slug": "gmx",
+ "doc": "privacy-de",
+ "hunks": [
+  {
+   "header": "@@ -198,6 +198,26 @@ Möglichkeit zur Nutzung unseres Angebots",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Wir betreiben unser Angebot mit einem sogenannten Consent or Pay Modell. Du hast die Wahl, ein kostenpflichtiges Abo abzuschließen, mit welchem du unser Angebot ohne Fremdwerbebanner (Premium-Postfach) und ohne Werbetracking („TrackFree“) nutzen kannst. Alternativ besteht die Möglichkeit, in Werbetracking und personalisierte Werbung einzuwilligen. Auf diese Weise kannst du unser Angebot ohne Entgelt nutzen und wir finanzieren unser Angebot über personalisierte Werbung. Du kannst deine Einwilligung jederzeit über unseren Consent-Layer verwalten. Deine Einwilligungspräferenzen verarbeiten wir zur Erfüllung einer rechtlichen Verpflichtung."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Zahlungsdienstleister und Zahlungsarten"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Für die Abwicklung von Zahlungen verarbeiten und übermitteln wir die hierfür erforderlichen Daten, insbesondere Name, Rechnungs- und Zahlungsdaten, abhängig von der von Ihnen gewählten Zahlungsart an die jeweils an der Zahlungsabwicklung beteiligten Partner:"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "SEPA-Lastschrift: Die Lastschrift wird unmittelbar über unsere kontoführende Bank abgewickelt."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Kreditkarte (Visa und Mastercard): Die Zahlungsabwicklung erfolgt über Elavon Merchant Services (U.S. Bank Europe DAC), Lyoner Straße 36, 60528 Frankfurt am Main, Datenschutz bei Elavon"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Kreditkarte (American Express): Die Zahlungsabwicklung erfolgt über American Express Payments Europe, S.L., Güterplatz 1, 60327 Frankfurt am Main, Datenschutz bei American Express"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "PayPal (Europe) S.à r.l. et Cie, S.C.A., Luxemburg (PayPal-Zahlungen), Datenschutz bei PayPal"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Für Zahlungen mit Google Pay und Apple Pay setzen wir Adyen N.V., Simon Carmiggeltstraat 6-50, 1011 DJ Amsterdam, Niederlande, als Zahlungsdienstleister ein (Datenschutz bei Adyen )."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland (Google Pay), Datenschutz bei Google und Google Payments"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Apple Distribution International Limited, Hollyhill Industrial Estate, Cork, Irland (Apple Pay), Datenschutz bei Apple und Apple Pay"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Die Verarbeitung erfolgt zur Vertragserfüllung gemäß Art. 6 Abs. 1 lit. b DSGVO. Die im Einzelfall verfügbaren Zahlungsdienstleister werden Ihnen im Bestellprozess angezeigt. Die genannten Zahlungsdienstleister verarbeiten die ihnen übermittelten Daten regelmäßig als eigenständig Verantwortliche im Sinne der DSGVO, insbesondere zum Zwecke der Zahlungsabwicklung, Betrugsprävention, Risikoanalyse und zur Erfüllung gesetzlicher Verpflichtungen. Nähere Informationen finden Sie in den Datenschutzhinweisen des jeweils gewählten Zahlungsdienstleisters."
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Entwicklung und Verbesserung der Angebote"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Auf Grundlage deiner Einwilligung verwenden wir Nutzungsdaten, um Angebote zu verbessern und neue Produkte und Angebote zu entwickeln. Darüber hinaus verarbeiten wir auf Grundlage unseres berechtigten Interesses Nutzungsdaten (z. B. Seitenaufrufe, Klickraten, Verweildauer, Downloadraten) auch für interne Auswertungen."
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

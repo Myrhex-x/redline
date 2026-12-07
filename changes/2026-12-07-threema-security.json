@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-07-threema-security",
+ "date": "2026-12-07",
+ "slug": "threema",
+ "doc": "security",
+ "hunks": [
+  {
+   "header": "@@ -238,9 +238,9 @@ Partner Finder",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Blog"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "What’s behind the current wave of cyberattacks?"
+    },
+    {
+     "t": "+",
+     "s": "Threema Apps Shine in External Audit"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Privacy Tips from the Threema Team – Part 1"
+    },
+    {
+     "t": "+",
+     "s": "Notifications for Emoji Reactions"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Blog"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -292,8 +292,6 @@ Why Threema?",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Security"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Threema Apps Shine in External Security Audit 🚀 Learn more"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Zero-Knowledge Security and Legal Compliance"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Threema protects confidential information, avoids metadata, and is GDPR-compliant – “Security by Design” is our philosophy."
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

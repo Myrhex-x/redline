@@ -7,10 +7,10 @@
   },
   {
    "doc": "privacy",
-   "chars": 60523
+   "chars": 59667
   }
  ],
- "totalChars": 64472,
+ "totalChars": 63616,
  "terms": [
   {
    "group": "eu",
@@ -91,11 +91,15 @@
    "group": "scan",
    "label": "scan / scanning / gescannt",
    "pattern": "\\bscan(?:s|ned|ning)?\\b|gescannt|scannen",
-   "count": 1,
+   "count": 2,
    "samples": [
     {
      "doc": "privacy",
-     "quote": "…eats, protect public safety, and secure Zoom products and services. Zoom uses advanced tools to automatically scan certain types of content such as virtual backgrounds, profile images, incoming emails to Zoom’s native email…"
+     "quote": "…eats, protect public safety, and secure Zoom products and services, Zoom uses advanced tools to automatically scan content for the purpose of detecting and preventing violations of our terms or policies and illegal or other…"
+    },
+    {
+     "doc": "privacy",
+     "quote": "…ess contact data - Simplifies description, while maintaining existing scope, of content subject to automatic scanning to help prevent violations of Zoom's terms and policies and illegal or other harmful activity - Updates prod…"
     }
    ]
   },
@@ -103,8 +107,13 @@
    "group": "scan",
    "label": "automated detection / automatisierte Erkennung",
    "pattern": "automat(?:ed|ic) (?:detection|review|scanning|means)|automatisierte? (?:erkennung|prüfung|verfahren)",
-   "count": 0,
-   "samples": []
+   "count": 1,
+   "samples": [
+    {
+     "doc": "privacy",
+     "quote": "…lude business contact data - Simplifies description, while maintaining existing scope, of content subject to automatic scanning to help prevent violations of Zoom's terms and policies and illegal or other harmful activity - Updates prod…"
+    }
+   ]
   },
   {
    "group": "scan",

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-07-slack-security",
+ "date": "2026-12-07",
+ "slug": "slack",
+ "doc": "security",
+ "hunks": [
+  {
+   "header": "@@ -24,7 +24,8 @@ Agentic Platform All your people, apps, and agents",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Workflow Builder Automate everyday tasks"
+    },
+    {
+     "t": " ",
+     "s": "Trust & Security Keep work private and secure"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "What's new See latest feature releases Slack Marketplace Browse over 2,600 apps"
+    },
+    {
+     "t": "+",
+     "s": "What's new See latest feature releases"
+    },
+    {
+     "t": "+",
+     "s": "Slack Marketplace Browse over 2,600 apps"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Watch demo Download Slack"
+    },
+    {
+     "t": " ",
+     "s": "See all features →"
+    }
+   ]
+  },
+  {
+   "header": "@@ -125,7 +126,8 @@ Agentic Platform All your people, apps, and agents",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Workflow Builder Automate everyday tasks"
+    },
+    {
+     "t": " ",
+     "s": "Trust & Security Keep work private and secure"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "What's new See latest feature releases Slack Marketplace Browse over 2,600 apps"
+    },
+    {
+     "t": "+",
+     "s": "What's new See latest feature releases"
+    },
+    {
+     "t": "+",
+     "s": "Slack Marketplace Browse over 2,600 apps"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Solutions BY DEPARTMENT"
+    },
+    {
+     "t": " ",
+     "s": "Frontline"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
