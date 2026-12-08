@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-08-playstation-privacy",
+ "date": "2026-12-08",
+ "slug": "playstation",
+ "doc": "privacy",
+ "hunks": [
+  {
+   "header": "@@ -290,4 +290,3 @@ Privacy policy",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Website terms of use"
+    },
+    {
+     "t": " ",
+     "s": "Site Map"
+    },
+    {
+     "t": " ",
+     "s": "Cookies Policy"
+    },
+    {
+     "t": "-",
+     "s": "Software Usage Terms"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
