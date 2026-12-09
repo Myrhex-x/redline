@@ -3,10 +3,10 @@
  "documents": [
   {
    "doc": "chat-control",
-   "chars": 79364
+   "chars": 79213
   }
  ],
- "totalChars": 79364,
+ "totalChars": 79213,
  "terms": [
   {
    "group": "eu",
@@ -44,7 +44,7 @@
    "group": "eu",
    "label": "Chat Control / Chatkontrolle",
    "pattern": "chat[\\s-]?control|chatkontrolle",
-   "count": 172,
+   "count": 173,
    "samples": [
     {
      "doc": "chat-control",
@@ -104,7 +104,7 @@
    "group": "csam",
    "label": "child sexual abuse / Kindesmissbrauch",
    "pattern": "child sexual abuse|child sexual exploitation|kindesmissbrauch|missbrauchsdarstellung",
-   "count": 31,
+   "count": 32,
    "samples": [
     {
      "doc": "chat-control",
@@ -112,11 +112,11 @@
     },
     {
      "doc": "chat-control",
-     "quote": "…oy chat control Targeted scanning of specific individuals and groups reasonably suspicious of being linked to child sexual abuse material only Providers may search chats at their own discretion (“voluntarily”), without suspicion and witho…"
+     "quote": "…ulation is currently being negotiated behind closed doors. On 8 December trilogue negotiations on a permanent Child Sexual Abuse regulation (Chat Control 2.0) ended without an agreement. EU governments insisted on making the temporary mas…"
     },
     {
      "doc": "chat-control",
-     "quote": "…rmitted with a judicial warrant and only limited to persons or groups of persons suspected of being linked to child sexual abuse material. We want to safeguard trust in secure end-to-end encryption . We clearly exclude so-called client-s…"
+     "quote": "…oy chat control Targeted scanning of specific individuals and groups reasonably suspicious of being linked to child sexual abuse material only Providers may search chats at their own discretion (“voluntarily”), without suspicion and witho…"
     }
    ]
   },
@@ -178,11 +178,11 @@
     },
     {
      "doc": "chat-control",
-     "quote": "…voluntary” Chat Control (own-initiative searches by providers in non-public content) Providers may choose to scan non-public content (including messenger chats and non-public hosted content). Indiscriminate scanning: Allow…"
+     "quote": "…egulation (Chat Control 2.0) ended without an agreement. EU governments insisted on making the temporary mass scanning of unsuspected citizens’ chats (Chat Control 1.0) permanent. The European Parliament, by contrast, stood firm…"
     },
     {
      "doc": "chat-control",
-     "quote": "…choose to scan non-public content (including messenger chats and non-public hosted content). Indiscriminate scanning: Allows providers to scan their entire service without limiting the scanning to individual criminal suspects…"
+     "quote": "…(Chat Control 1.0) permanent. The European Parliament, by contrast, stood firm on its demand to restrict the scanning of private communications to suspects. Talks could resume in 2027, but no agreement on the core issue of Chat…"
     }
    ]
   },

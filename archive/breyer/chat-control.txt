@@ -139,9 +139,9 @@ https://www.patrick-breyer.de/wp-content/uploads/2023/01/chatcontrol-explainer.m
 
 Take action to stop Chat Control
 
-The final content of the Chat Control 2.0 regulation is currently being negotiated behind closed doors. A potentially final and decisive trilogue will take place on Tuesday, 8 December. EU negotiators are under immense pressure to force a “dirty deal” that would permanently normalize mass surveillance across Europe.
+The final content of the Chat Control 2.0 regulation is currently being negotiated behind closed doors. On 8 December trilogue negotiations on a permanent Child Sexual Abuse regulation (Chat Control 2.0) ended without an agreement. EU governments insisted on making the temporary mass scanning of unsuspected citizens’ chats (Chat Control 1.0) permanent. The European Parliament, by contrast, stood firm on its demand to restrict the scanning of private communications to suspects. Talks could resume in 2027, but no agreement on the core issue of Chat Control scanning is in sight. Read more
 
-This is what Council (EU governments) are proposing in the trilogue:
+This is what Council (EU governments) proposed in the trilogue:
 
 Permanent “voluntary” Chat Control (own-initiative searches by providers in non-public content)
 
@@ -171,15 +171,9 @@ For the first time, an “independent administrative authority” (without a cou
 
 Take action
 
-As we enter the final round of negotiations, we must expand the resistance:
-
-Contact your MEPs via fightchatcontrol.eu ! Tell them to stand by the Parliament’s mandate: Judicial warrants for specific suspects only. No loopholes for voluntary mass scanning.
-
 Explain to your friends why this is an important topic. This short video, translated to all European languages , is a good start – feel free to use and share it. Also available on PeerTube (EN) and YouTube (DE) .
 
 Take action now. We are the resistance against Chat Control!
-
-Write to your MEP! Use the template provided by fightchatcontrol.eu to warn them against the voluntary mass scanning loophole.
 
 Talk about it! Inform others about the dangers of chat control. Use the sharepics and videos available here .
 
@@ -1184,6 +1178,15 @@ Council of European Professional Informatics Societies (CEPIS): Europe has a rig
 
 Related topics
 
+09. December 2026
+
+Chat Control 2.0 Talks End Without Deal: EU Member States Block Child Protection Law
+
+European Parliament
+Freedom, democracy and transparency
+
+0
+
 01. December 2026
 
 EU Governments to Greenlight Chat Control 2.0 Mass Scanning mandate – Nearly 600 Scientists Issue Urgent Warning
@@ -1196,15 +1199,6 @@ Freedom, democracy and transparency
 30. September 2026
 
 Chat Control 2.0 Trilogue Update: No mass scanning deal for now – European Parliament stands firm against “Search Plans”
-
-European Parliament
-Freedom, democracy and transparency
-
-0
-
-28. September 2026
-
-EU Chat Control: Governments push “Search Plans” to permanently legalise chat mass scanning in Final Trilogue Showdown
 
 European Parliament
 Freedom, democracy and transparency

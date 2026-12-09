@@ -1,0 +1,264 @@
+{
+ "id": "2026-12-09-breyer-chat-control",
+ "date": "2026-12-09",
+ "slug": "breyer",
+ "doc": "chat-control",
+ "hunks": [
+  {
+   "header": "@@ -139,9 +139,9 @@ https://www.patrick-breyer.de/wp-content/uploads/2023/01/chatcontrol-explainer.m",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Take action to stop Chat Control"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "The final content of the Chat Control 2.0 regulation is currently being negotiated behind closed doors. A potentially final and decisive trilogue will take place on Tuesday, 8 December. EU negotiators are under immense pressure to force a “dirty deal” that would permanently normalize mass surveillance across Europe."
+    },
+    {
+     "t": "+",
+     "s": "The final content of the Chat Control 2.0 regulation is currently being negotiated behind closed doors. On 8 December trilogue negotiations on a permanent Child Sexual Abuse regulation (Chat Control 2.0) ended without an agreement. EU governments insisted on making the temporary mass scanning of unsuspected citizens’ chats (Chat Control 1.0) permanent. The European Parliament, by contrast, stood firm on its demand to restrict the scanning of private communications to suspects. Talks could resume in 2027, but no agreement on the core issue of Chat Control scanning is in sight. Read more"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "This is what Council (EU governments) are proposing in the trilogue:"
+    },
+    {
+     "t": "+",
+     "s": "This is what Council (EU governments) proposed in the trilogue:"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Permanent “voluntary” Chat Control (own-initiative searches by providers in non-public content)"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -171,16 +171,10 @@ For the first time, an “independent administrative authority” (without a cou",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Take action"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "As we enter the final round of negotiations, we must expand the resistance:"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Contact your MEPs via fightchatcontrol.eu ! Tell them to stand by the Parliament’s mandate: Judicial warrants for specific suspects only. No loopholes for voluntary mass scanning."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Explain to your friends why this is an important topic. This short video, translated to all European languages , is a good start – feel free to use and share it. Also available on PeerTube (EN) and YouTube (DE) ."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Take action now. We are the resistance against Chat Control!"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Write to your MEP! Use the template provided by fightchatcontrol.eu to warn them against the voluntary mass scanning loophole."
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Talk about it! Inform others about the dangers of chat control. Use the sharepics and videos available here ."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Generate attention on social media! Use the hashtags #chatcontrol and #StopScanningMe"
+    }
+   ]
+  },
+  {
+   "header": "@@ -1184,27 +1178,27 @@ Council of European Professional Informatics Societies (CEPIS): Europe has a rig",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Related topics"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "01. December 2026"
+    },
+    {
+     "t": "+",
+     "s": "09. December 2026"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "EU Governments to Greenlight Chat Control 2.0 Mass Scanning mandate – Nearly 600 Scientists Issue Urgent Warning"
+    },
+    {
+     "t": "+",
+     "s": "Chat Control 2.0 Talks End Without Deal: EU Member States Block Child Protection Law"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "European Parliament"
+    },
+    {
+     "t": " ",
+     "s": "Freedom, democracy and transparency"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "0"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "30. September 2026"
+    },
+    {
+     "t": "+",
+     "s": "01. December 2026"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Chat Control 2.0 Trilogue Update: No mass scanning deal for now – European Parliament stands firm against “Search Plans”"
+    },
+    {
+     "t": "+",
+     "s": "EU Governments to Greenlight Chat Control 2.0 Mass Scanning mandate – Nearly 600 Scientists Issue Urgent Warning"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "European Parliament"
+    },
+    {
+     "t": " ",
+     "s": "Freedom, democracy and transparency"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "0"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "28. September 2026"
+    },
+    {
+     "t": "+",
+     "s": "30. September 2026"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "EU Chat Control: Governments push “Search Plans” to permanently legalise chat mass scanning in Final Trilogue Showdown"
+    },
+    {
+     "t": "+",
+     "s": "Chat Control 2.0 Trilogue Update: No mass scanning deal for now – European Parliament stands firm against “Search Plans”"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "European Parliament"
+    },
+    {
+     "t": " ",
+     "s": "Freedom, democracy and transparency"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

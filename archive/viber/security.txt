@@ -1,179 +1,228 @@
-Home
+Skip to content
 
-Download
-
-Features
-
-Communities
-
-Security
-
-Viber Out
-
-Blog
-
-Business
-
-Home
-
-Download
+Privacy
 
 Features
 
+Messenger
+
 Communities
 
-Security
+ChatGPT in Viber
+
+Viber Plus
+
+Viber Dating
+
+Viber Pay
 
 Viber Out
 
-Blog
+Viber eSIM
 
-Business
+Marketplace
 
-Business
+Viber for business
 
-Private and secure messaging
+Help
 
-All around the world, users turn to Viber to have open and authentic conversations with their friends, family and colleagues. With Viber you can rest assured, knowing that your personal chats are always protected and private and that all your conversations are your own. Our mission is to protect that privacy so you never have to think twice about what you can or can’t share when you’re using Viber.
+En
 
-Your browser does not support the video tag.
+English
 
-We don’t read or listen to any of your chats and calls
+Ελληνικά
 
-Unlike some other messaging apps, Viber can’t read your personal chats (one-on-one chats and group chats) or listen in on your one-on-one audio or video calls. We use end-to-end encryption by default, so no need to go out of your way to turn it on. Your private and group communications are completely safe so that only you and the people you’re talking to can read or hear them.
+Tiếng Việt
 
-We can’t and don’t sell what you share
+български
 
-When your chats are protected by end-to-end encryption, no one can access them. Perhaps most importantly, Viber doesn’t have access to them—which means nothing you share can be used by Viber or 3rd parties to target you with ads later. Some other messaging apps don’t offer end-to-end encryption by default—hence they can access, read, and sell your private conversations to others for advertising purposes.
+Српски језик
 
-More than encryption
+Русский
 
-Not only are your communications protected by end-to-end encryption by default, but nothing you share is ever stored on Viber’s servers once delivered. Messages you send make their way from your device to the recipient as an encrypted code. If the recipient’s phone is off or they don’t have an internet connection—your message will wait patiently on Viber’s servers for a limited time only—still safe and encrypted—until their device is set to receive and decrypt it.
+Українська
 
-100% privacy you can trust
+Download
 
-6 ways to ensure your message, chats, and calls are completely private and also empower you with more privacy when you want it.
+Privacy
 
-End-to-end encryption by default
+Features
 
-Messages you send make their way from your device to the recipient’s in the form of an encrypted code that only their device can translate to plain text using an encryption key.
+Messenger
 
-Encryption keys exist only on user devices and nowhere else. So no one—not even Viber—can read your messages.
+Communities
 
-Disappearing Messages
+ChatGPT in Viber
 
-Set a self-destruct timer for every message in your chat so that after your message is read, it is automatically deleted from the Viber chat— all sides of the conversation.
+Viber Plus
 
-While its ON, screenshot actions will be notified in the chat. Privacy is privacy 😉
+Viber Dating
 
-Edit & Delete Messages for All
+Viber Pay
 
-Sending a message with a typo can be annoying, but don’t stress—just long tap the message and quickly fix it.
+Viber Out
 
-If you still want to, delete the sent message on all sides of the conversation, even if it was already seen. You control what you share.
+Viber eSIM
 
-Hidden-Number Chats
+Marketplace
 
-When you meet new people in a community or find them by name search on Viber— start a safer chat directly, without the need to exchange or expose yours or their phone numbers.
+Viber for business
 
-Hide Chats
+Help
 
-Planning a surprise party and don’t want anyone to accidentally see your conversation? Hide chats from your chat list and access them whenever you need to with a PIN.
+Download
 
-Under the radar
+Your
 
-Control when others can see your online status and the delivery status of the messages they send you.
+trusted space.
 
-Learn more about Viber’s security measures on our support site .
+Enjoy a rich, secure app experience. Your personal chats are always protected, so you can chat, express yourself and pay with confidence.
 
-Viber’s security protocol was based on the “double ratchet” protocol found in Open Whisper Systems Signal application, with our own proprietary implementation and additions. Our entire security overview is available here .
+For your
+
+eyes only.
+
+Your messages are always end-to-end encrypted. They go from your device to the recipient's as unreadable code that only their device can unlock. Not even Viber can read or store them.
+
+Top security,
+verified.
+
+Stiftung Warentest – Germany's leading consumer watchdog – rates us among the top 3 most secure messaging apps.
+
+Plus, Viber's achieved SOC 2 Type II certification – rock-solid proof of our dedication to data security and your privacy.
+
+Complete peace of mind.
+
+Stay safe from scams.
+
+Customise Viber's security features to minimise spam and activate Caller ID to screen every incoming call, including those from outside the Viber network.
+
+Activate Now
+
+Ultimate Discretion.
+
+For conversations that require extra privacy, Viber lets you hide entire chats. Hidden Chats disappear from your regular chat list and are only accessible with your unique PIN.
+
+Activate Now
+
+Full Control.
+
+With Viber, you can make any message disappear. Set a timer, and once read, it's gone – from both your phone and the recipient's.
+
+Activate Now
+
+Double the security.
+
+With 2-step verification, only you can access your Viber account. Changing devices? Your PIN adds an extra layer of protection.
+
+Activate Now
+
+Take your
+
+privacy further
+
+with Viber Plus.
+
+Get your free trial
+
+Take it back.
+
+No trace.
+
+Sent something you regret? Delete your messages completely, without the recipient knowing you ever sent them.
+
+Go
+
+incognito.
+
+See who's online and if they've read your messages, all while keeping your own activity hidden.
+
+Peace out,
+
+silently.
+
+Leave unwanted group chats without the drama.
+
+Get your free trial
+
+Frequently asked
+
+questions
+
+How does Viber protect my privacy?
+
+Your privacy is built into Viber. From encrypted messages and calls to privacy controls that let you decide who can contact you and what you share, you’re always in control of your experience.
+
+What does it mean that my messages are end-to-end encrypted ?
+
+It means your messages and calls are private. Only you and the people you’re chatting with can see or hear them – not even Viber.
+
+How does Viber help keep conversations safe?
+
+Viber includes built-in tools that help keep conversations safe and enjoyable. You can control who contacts you, block or report unwanted interactions, and use features designed to reduce spam.
+
+Why does Viber ask for access to my contacts and device permissions?
+
+Viber uses permissions to power features like messaging, calling, sharing photos, and receiving notifications. You choose which permissions to allow and can change them whenever you like.
+
+How is my data used for AI features?
+
+AI features only use the information needed to provide the requested experience. The data that’s used depends on the feature, and you can maintain control through your privacy settings and permissions.
 
 Viber
+
+Privacy
+
 Features
 
-Communities
+Services
 
-Blog
+Viber Desktop
 
-Security
+Viber for business
 
-Viber Out
-
-Business
-
-Support
+Newsroom
 
 Company
-About Viber
 
-Brand Center
+About
+
+Help Center
 
 Careers
 
 Terms & Policies
 
-Terms of Service
-
-Privacy Policy
-
-Ads Policy
-
 US Privacy Settings
 
-Caller ID Opt Out
-
 Download
-Android
-
-iPhone & iPad
-
-Windows PC
-
-Mac
-
-Linux
 
 English
 
 English
 
-Español
-
-Deutsch
-
-Français
-
-Magyar
-
-Italiano
-
-日本語
-
-Português
-
-Русский
+Ελληνικά
 
 Tiếng Việt
 
-العربية
+български
 
-Tagalog
+Српски језик
+
+Русский
 
 Українська
 
-Greek
-
-Cyprus
-
-© 2026 Viber Media S.à r.l.
+Cookies Settings
 
 Rakuten Viki
-Rakuten Kobo
-Rakuten Travel
-Rakuten
-Marketing
-Rakuten Insight
-Rakuten TV
-About Rakuten
 
-Cookie Settings
+Rakuten Kobo
+
+Rakuten Travel
+
+Rakuten Rewards
+
+Rakuten TV
+
+About Rakuten

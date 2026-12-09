@@ -1,5 +1,60 @@
 [
  {
+  "id": "2026-12-09-breyer-chat-control",
+  "date": "2026-12-09",
+  "slug": "breyer",
+  "company": "Patrick Breyer (MEP, 2019–2024)",
+  "doc": "chat-control",
+  "docTitle": "Chat Control overview",
+  "kind": "change",
+  "added": 8,
+  "removed": 14
+ },
+ {
+  "id": "2026-12-09-gmx-privacy-de",
+  "date": "2026-12-09",
+  "slug": "gmx",
+  "company": "GMX (1&1 Mail)",
+  "doc": "privacy-de",
+  "docTitle": "Datenschutzhinweise (German, full)",
+  "kind": "change",
+  "added": 2,
+  "removed": 0
+ },
+ {
+  "id": "2026-12-09-linkedin-privacy",
+  "date": "2026-12-09",
+  "slug": "linkedin",
+  "company": "LinkedIn",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 28,
+  "removed": 4
+ },
+ {
+  "id": "2026-12-09-viber-privacy",
+  "date": "2026-12-09",
+  "slug": "viber",
+  "company": "Viber",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 72,
+  "removed": 62
+ },
+ {
+  "id": "2026-12-09-viber-security",
+  "date": "2026-12-09",
+  "slug": "viber",
+  "company": "Viber",
+  "doc": "security",
+  "docTitle": "Security / E2EE description",
+  "kind": "change",
+  "added": 133,
+  "removed": 84
+ },
+ {
   "id": "2026-12-08-breyer-chat-control",
   "date": "2026-12-08",
   "slug": "breyer",

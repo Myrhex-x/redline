@@ -580,6 +580,8 @@ Bearbeitung von Behördenanfragen
 
 Wir sind zur Erfüllung gesetzlicher Auskunfts- und Herausgabepflichten gemäß Art. 6 Abs. 1 lit. c DSGVO i. V. m. den jeweils einschlägigen gesetzlichen Vorschriften verpflichtet, gegenüber Behörden personenbezogene Daten offenzulegen.
 
+Gegebenenfalls kann nach sorgfältiger Prüfung der Umstände des Einzelfalls und unter Abwägung der betroffenen Interessen und Grundrechte eine Übermittlung personenbezogener Daten an zuständige Behörden auch auf Grundlage eines berechtigten Interesses, insbesondere zum Schutz unserer Rechte und der Rechte Dritter, erfolgen.
+
 Zur Bearbeitung der Anfragen von Behörden, insbesondere Strafverfolgungsbehörden und Staatsanwaltschaften, bedienen wir uns der valantic GmbH, Ainmillerstraße 22, 80801 München, als Auftragsverarbeiter gemäß Art. 28 DSGVO. Im Rahmen der Bearbeitung können Bestands-/Stammdaten, Nutzungsdaten, Inhaltsdaten und Verkehrsdaten verarbeitet werden, soweit dies für die Bearbeitung der jeweiligen Anfrage erforderlich ist. Die Verarbeitung erfolgt ausschließlich in Deutschland und stützt sich auf unser berechtigtes Interesse an der Erfüllung rechtlicher Anforderungen sowie an einer ordnungsgemäßen Bearbeitung behördlicher Anfragen.
 
 Unternehmensprofile in sozialen Netzwerken

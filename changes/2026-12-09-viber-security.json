@@ -1,0 +1,1262 @@
+{
+ "id": "2026-12-09-viber-security",
+ "date": "2026-12-09",
+ "slug": "viber",
+ "doc": "security",
+ "hunks": [
+  {
+   "header": "@@ -1,179 +1,228 @@",
+   "lines": [
+    {
+     "t": "-",
+     "s": "Home"
+    },
+    {
+     "t": "+",
+     "s": "Skip to content"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Download"
+    },
+    {
+     "t": "+",
+     "s": "Privacy"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Features"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Messenger"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Communities"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Security"
+    },
+    {
+     "t": "+",
+     "s": "ChatGPT in Viber"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Viber Plus"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Viber Dating"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Viber Pay"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Viber Out"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Blog"
+    },
+    {
+     "t": "+",
+     "s": "Viber eSIM"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Marketplace"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Viber for business"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Help"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "En"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "English"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Ελληνικά"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Tiếng Việt"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "български"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Српски језик"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Business"
+    },
+    {
+     "t": "+",
+     "s": "Русский"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Home"
+    },
+    {
+     "t": "+",
+     "s": "Українська"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Download"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Privacy"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Features"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Messenger"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Communities"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Security"
+    },
+    {
+     "t": "+",
+     "s": "ChatGPT in Viber"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Viber Plus"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Viber Dating"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Viber Pay"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Viber Out"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Blog"
+    },
+    {
+     "t": "+",
+     "s": "Viber eSIM"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Business"
+    },
+    {
+     "t": "+",
+     "s": "Marketplace"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Business"
+    },
+    {
+     "t": "+",
+     "s": "Viber for business"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Private and secure messaging"
+    },
+    {
+     "t": "+",
+     "s": "Help"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "All around the world, users turn to Viber to have open and authentic conversations with their friends, family and colleagues. With Viber you can rest assured, knowing that your personal chats are always protected and private and that all your conversations are your own. Our mission is to protect that privacy so you never have to think twice about what you can or can’t share when you’re using Viber."
+    },
+    {
+     "t": "+",
+     "s": "Download"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Your browser does not support the video tag."
+    },
+    {
+     "t": "+",
+     "s": "Your"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "We don’t read or listen to any of your chats and calls"
+    },
+    {
+     "t": "+",
+     "s": "trusted space."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Unlike some other messaging apps, Viber can’t read your personal chats (one-on-one chats and group chats) or listen in on your one-on-one audio or video calls. We use end-to-end encryption by default, so no need to go out of your way to turn it on. Your private and group communications are completely safe so that only you and the people you’re talking to can read or hear them."
+    },
+    {
+     "t": "+",
+     "s": "Enjoy a rich, secure app experience. Your personal chats are always protected, so you can chat, express yourself and pay with confidence."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "We can’t and don’t sell what you share"
+    },
+    {
+     "t": "+",
+     "s": "For your"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "When your chats are protected by end-to-end encryption, no one can access them. Perhaps most importantly, Viber doesn’t have access to them—which means nothing you share can be used by Viber or 3rd parties to target you with ads later. Some other messaging apps don’t offer end-to-end encryption by default—hence they can access, read, and sell your private conversations to others for advertising purposes."
+    },
+    {
+     "t": "+",
+     "s": "eyes only."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "More than encryption"
+    },
+    {
+     "t": "+",
+     "s": "Your messages are always end-to-end encrypted. They go from your device to the recipient's as unreadable code that only their device can unlock. Not even Viber can read or store them."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Not only are your communications protected by end-to-end encryption by default, but nothing you share is ever stored on Viber’s servers once delivered. Messages you send make their way from your device to the recipient as an encrypted code. If the recipient’s phone is off or they don’t have an internet connection—your message will wait patiently on Viber’s servers for a limited time only—still safe and encrypted—until their device is set to receive and decrypt it."
+    },
+    {
+     "t": "+",
+     "s": "Top security,"
+    },
+    {
+     "t": "+",
+     "s": "verified."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "100% privacy you can trust"
+    },
+    {
+     "t": "+",
+     "s": "Stiftung Warentest – Germany's leading consumer watchdog – rates us among the top 3 most secure messaging apps."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "6 ways to ensure your message, chats, and calls are completely private and also empower you with more privacy when you want it."
+    },
+    {
+     "t": "+",
+     "s": "Plus, Viber's achieved SOC 2 Type II certification – rock-solid proof of our dedication to data security and your privacy."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "End-to-end encryption by default"
+    },
+    {
+     "t": "+",
+     "s": "Complete peace of mind."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Messages you send make their way from your device to the recipient’s in the form of an encrypted code that only their device can translate to plain text using an encryption key."
+    },
+    {
+     "t": "+",
+     "s": "Stay safe from scams."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Encryption keys exist only on user devices and nowhere else. So no one—not even Viber—can read your messages."
+    },
+    {
+     "t": "+",
+     "s": "Customise Viber's security features to minimise spam and activate Caller ID to screen every incoming call, including those from outside the Viber network."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Disappearing Messages"
+    },
+    {
+     "t": "+",
+     "s": "Activate Now"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Set a self-destruct timer for every message in your chat so that after your message is read, it is automatically deleted from the Viber chat— all sides of the conversation."
+    },
+    {
+     "t": "+",
+     "s": "Ultimate Discretion."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "While its ON, screenshot actions will be notified in the chat. Privacy is privacy 😉"
+    },
+    {
+     "t": "+",
+     "s": "For conversations that require extra privacy, Viber lets you hide entire chats. Hidden Chats disappear from your regular chat list and are only accessible with your unique PIN."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Edit & Delete Messages for All"
+    },
+    {
+     "t": "+",
+     "s": "Activate Now"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Sending a message with a typo can be annoying, but don’t stress—just long tap the message and quickly fix it."
+    },
+    {
+     "t": "+",
+     "s": "Full Control."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "If you still want to, delete the sent message on all sides of the conversation, even if it was already seen. You control what you share."
+    },
+    {
+     "t": "+",
+     "s": "With Viber, you can make any message disappear. Set a timer, and once read, it's gone – from both your phone and the recipient's."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Hidden-Number Chats"
+    },
+    {
+     "t": "+",
+     "s": "Activate Now"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "When you meet new people in a community or find them by name search on Viber— start a safer chat directly, without the need to exchange or expose yours or their phone numbers."
+    },
+    {
+     "t": "+",
+     "s": "Double the security."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Hide Chats"
+    },
+    {
+     "t": "+",
+     "s": "With 2-step verification, only you can access your Viber account. Changing devices? Your PIN adds an extra layer of protection."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Planning a surprise party and don’t want anyone to accidentally see your conversation? Hide chats from your chat list and access them whenever you need to with a PIN."
+    },
+    {
+     "t": "+",
+     "s": "Activate Now"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Under the radar"
+    },
+    {
+     "t": "+",
+     "s": "Take your"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Control when others can see your online status and the delivery status of the messages they send you."
+    },
+    {
+     "t": "+",
+     "s": "privacy further"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Learn more about Viber’s security measures on our support site ."
+    },
+    {
+     "t": "+",
+     "s": "with Viber Plus."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Viber’s security protocol was based on the “double ratchet” protocol found in Open Whisper Systems Signal application, with our own proprietary implementation and additions. Our entire security overview is available here ."
+    },
+    {
+     "t": "+",
+     "s": "Get your free trial"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Viber"
+    },
+    {
+     "t": "-",
+     "s": "Features"
+    },
+    {
+     "t": "+",
+     "s": "Take it back."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Communities"
+    },
+    {
+     "t": "+",
+     "s": "No trace."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Blog"
+    },
+    {
+     "t": "+",
+     "s": "Sent something you regret? Delete your messages completely, without the recipient knowing you ever sent them."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Security"
+    },
+    {
+     "t": "+",
+     "s": "Go"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Viber Out"
+    },
+    {
+     "t": "+",
+     "s": "incognito."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Business"
+    },
+    {
+     "t": "+",
+     "s": "See who's online and if they've read your messages, all while keeping your own activity hidden."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Support"
+    },
+    {
+     "t": "+",
+     "s": "Peace out,"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Company"
+    },
+    {
+     "t": "-",
+     "s": "About Viber"
+    },
+    {
+     "t": "+",
+     "s": "silently."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Brand Center"
+    },
+    {
+     "t": "+",
+     "s": "Leave unwanted group chats without the drama."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Careers"
+    },
+    {
+     "t": "+",
+     "s": "Get your free trial"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Terms & Policies"
+    },
+    {
+     "t": "+",
+     "s": "Frequently asked"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Terms of Service"
+    },
+    {
+     "t": "+",
+     "s": "questions"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Privacy Policy"
+    },
+    {
+     "t": "+",
+     "s": "How does Viber protect my privacy?"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Ads Policy"
+    },
+    {
+     "t": "+",
+     "s": "Your privacy is built into Viber. From encrypted messages and calls to privacy controls that let you decide who can contact you and what you share, you’re always in control of your experience."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "US Privacy Settings"
+    },
+    {
+     "t": "+",
+     "s": "What does it mean that my messages are end-to-end encrypted ?"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Caller ID Opt Out"
+    },
+    {
+     "t": "+",
+     "s": "It means your messages and calls are private. Only you and the people you’re chatting with can see or hear them – not even Viber."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Download"
+    },
+    {
+     "t": "-",
+     "s": "Android"
+    },
+    {
+     "t": "+",
+     "s": "How does Viber help keep conversations safe?"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "iPhone & iPad"
+    },
+    {
+     "t": "+",
+     "s": "Viber includes built-in tools that help keep conversations safe and enjoyable. You can control who contacts you, block or report unwanted interactions, and use features designed to reduce spam."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Windows PC"
+    },
+    {
+     "t": "+",
+     "s": "Why does Viber ask for access to my contacts and device permissions?"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Mac"
+    },
+    {
+     "t": "+",
+     "s": "Viber uses permissions to power features like messaging, calling, sharing photos, and receiving notifications. You choose which permissions to allow and can change them whenever you like."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Linux"
+    },
+    {
+     "t": "+",
+     "s": "How is my data used for AI features?"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "English"
+    },
+    {
+     "t": "+",
+     "s": "AI features only use the information needed to provide the requested experience. The data that’s used depends on the feature, and you can maintain control through your privacy settings and permissions."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "English"
+    },
+    {
+     "t": "+",
+     "s": "Viber"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Español"
+    },
+    {
+     "t": "+",
+     "s": "Privacy"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Deutsch"
+    },
+    {
+     "t": "+",
+     "s": "Features"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Français"
+    },
+    {
+     "t": "+",
+     "s": "Services"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Magyar"
+    },
+    {
+     "t": "+",
+     "s": "Viber Desktop"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Italiano"
+    },
+    {
+     "t": "+",
+     "s": "Viber for business"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "日本語"
+    },
+    {
+     "t": "+",
+     "s": "Newsroom"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Português"
+    },
+    {
+     "t": "+",
+     "s": "Company"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Русский"
+    },
+    {
+     "t": "+",
+     "s": "About"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Tiếng Việt"
+    },
+    {
+     "t": "+",
+     "s": "Help Center"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "العربية"
+    },
+    {
+     "t": "+",
+     "s": "Careers"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Tagalog"
+    },
+    {
+     "t": "+",
+     "s": "Terms & Policies"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Українська"
+    },
+    {
+     "t": "+",
+     "s": "US Privacy Settings"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Greek"
+    },
+    {
+     "t": "+",
+     "s": "Download"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "English"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Cyprus"
+    },
+    {
+     "t": "+",
+     "s": "English"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "© 2026 Viber Media S.à r.l."
+    },
+    {
+     "t": "+",
+     "s": "Ελληνικά"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Tiếng Việt"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "български"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Српски језик"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Русский"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Українська"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Cookies Settings"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Rakuten Viki"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Rakuten Kobo"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Rakuten Travel"
+    },
+    {
+     "t": "-",
+     "s": "Rakuten"
+    },
+    {
+     "t": "-",
+     "s": "Marketing"
+    },
+    {
+     "t": "-",
+     "s": "Rakuten Insight"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Rakuten Rewards"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Rakuten TV"
+    },
+    {
+     "t": "-",
+     "s": "About Rakuten"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Cookie Settings"
+    },
+    {
+     "t": "+",
+     "s": "About Rakuten"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
