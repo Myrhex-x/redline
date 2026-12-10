@@ -3,11 +3,11 @@
  "documents": [
   {
    "doc": "guidelines",
-   "chars": 15015
+   "chars": 15050
   },
   {
    "doc": "law-enforcement",
-   "chars": 12962
+   "chars": 12997
   },
   {
    "doc": "play-safety",
@@ -15,14 +15,14 @@
   },
   {
    "doc": "privacy",
-   "chars": 42177
+   "chars": 42212
   },
   {
    "doc": "terms",
-   "chars": 63238
+   "chars": 63273
   }
  ],
- "totalChars": 138068,
+ "totalChars": 138208,
  "terms": [
   {
    "group": "eu",

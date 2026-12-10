@@ -19,10 +19,10 @@
   },
   {
    "doc": "privacy",
-   "chars": 93098
+   "chars": 93562
   }
  ],
- "totalChars": 160986,
+ "totalChars": 161450,
  "terms": [
   {
    "group": "eu",
@@ -94,7 +94,7 @@
    "group": "csam",
    "label": "child sexual abuse / Kindesmissbrauch",
    "pattern": "child sexual abuse|child sexual exploitation|kindesmissbrauch|missbrauchsdarstellung",
-   "count": 46,
+   "count": 47,
    "samples": [
     {
      "doc": "child-safety",

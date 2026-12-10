@@ -1,0 +1,317 @@
+{
+ "id": "2026-12-10-google-privacy",
+ "date": "2026-12-10",
+ "slug": "google",
+ "doc": "privacy",
+ "hunks": [
+  {
+   "header": "@@ -60,7 +60,7 @@ Privacy Checkup",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Looking to change your privacy settings?"
+    },
+    {
+     "t": " ",
+     "s": "Take the Privacy Checkup"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Effective November 30, 2026 | Archived versions | Download PDF"
+    },
+    {
+     "t": "+",
+     "s": "Effective December 10, 2026 | Archived versions | Download PDF"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Contents"
+    },
+    {
+     "t": " ",
+     "s": "Introduction"
+    }
+   ]
+  },
+  {
+   "header": "@@ -128,7 +128,7 @@ Information about things near your device , such as Wi-Fi access points, cell to",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "The types of location data we collect and how long we store it depend in part on your device and account settings. For example, you can turn your Android device’s location on or off using the device’s settings app. You can also turn on Timeline if you want to create a private map of where you go with your signed-in devices. Depending on your settings, your searches and other activity from Google services, which may also include location information, are saved as history to your Google Account. For example, activity from services like Search, Maps, and Shopping is saved to Search Services History, and your activity on some other Google sites and apps is saved to Web & App Activity. Learn more about how we use location information ."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "In some circumstances, Google also collects information about you from publicly accessible sources . For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse . We also receive information from partners to provide advertising and research services on their behalf ."
+    },
+    {
+     "t": "+",
+     "s": "In some circumstances, Google also collects information about you from publicly accessible sources . For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse . We also receive information from partners to provide advertising and research services on their behalf . We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences."
+    },
+    {
+     "t": " ",
+     "s": "We use various technologies to collect and store information, including cookies , pixel tags , local storage, such as browser web storage or application data caches , databases, and server logs ."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Why Google collects data"
+    }
+   ]
+  },
+  {
+   "header": "@@ -138,7 +138,7 @@ Provide our services",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "We use your information to deliver our services , like processing the terms you search for in order to return results or helping you share content by suggesting recipients from your contacts. Maintain & improve our services"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "We also use your information to ensure our services are working as intended , such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services. Develop new services"
+    },
+    {
+     "t": "+",
+     "s": "We also use your information to ensure our services are working as intended , such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services. Where possible, we anonymize your information before using it for these purposes. Develop new services"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "We use the information we collect in existing services to help us develop new ones. For example, understanding how people organized their photos in Picasa, Google’s first photos app, helped us design and launch Google Photos."
+    },
+    {
+     "t": " ",
+     "s": "Provide personalized services, including content and ads"
+    }
+   ]
+  },
+  {
+   "header": "@@ -159,7 +159,7 @@ Communicate with you",
+   "lines": [
+    {
+     "t": " ",
+     "s": "We use information we collect, like your email address, to interact with you directly. For example, we may send you a notification if we detect suspicious activity, like an attempt to sign in to your Google Account from an unusual location. Or we may let you know about upcoming changes or improvements to our services. And if you contact Google, we’ll keep a record of your request in order to help solve any issues you might be facing."
+    },
+    {
+     "t": " ",
+     "s": "Protect Google, our users, and the public"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "We use information to help improve the safety and reliability of our services. This includes detecting, preventing, and responding to fraud, abuse, security risks, and technical issues that could harm Google, our users, or the public ."
+    },
+    {
+     "t": "+",
+     "s": "We use information to help improve the safety and reliability of our services. This includes detecting, preventing, and responding to fraud, abuse, security risks, and technical issues that could harm Google, our users , or the public ."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "We use different technologies to process your information for these purposes. We use automated systems that analyze your content to provide you with things like tailored search results, personalized ads, or other features tailored to how you use our services. And we analyze your content to help us detect abuse such as spam, malware, and illegal content. We also use algorithms to recognize patterns in data. For example, Google Translate helps people communicate across languages by detecting common language patterns in phrases you ask it to translate."
+    },
+    {
+     "t": " ",
+     "s": "We may use the information we collect across our services and across your devices for the purposes described above. For example, depending on your available settings, if you watch videos of guitar players on YouTube, you might see an ad for guitar lessons on a site that uses our ad products. Depending on your account settings, your activity on other sites and apps may be associated with your personal information in order to improve Google’s services and the ads delivered by Google."
+    }
+   ]
+  },
+  {
+   "header": "@@ -243,7 +243,7 @@ When you’re signed in and interact with some Google services, like leaving com",
+   "lines": [
+    {
+     "t": " ",
+     "s": "When Google shares your information"
+    },
+    {
+     "t": " ",
+     "s": "We do not share your personal information with companies, organizations, or individuals outside of Google except in the following cases:"
+    },
+    {
+     "t": " ",
+     "s": "With your consent"
+    },
+    {
+     "t": "-",
+     "s": "We’ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. We also provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We’ll ask for your explicit consent to share any sensitive personal information ."
+    },
+    {
+     "t": "+",
+     "s": "We’ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising. We provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We’ll ask for your explicit consent to share any sensitive personal information ."
+    },
+    {
+     "t": " ",
+     "s": "With domain administrators"
+    },
+    {
+     "t": " ",
+     "s": "If you’re a student or work for an organization that uses Google services, your domain administrator and resellers who manage your account will have access to your Google Account. They may be able to:"
+    },
+    {
+     "t": " ",
+     "s": "Access and retain information stored in your account, like your email"
+    }
+   ]
+  },
+  {
+   "header": "@@ -258,9 +258,9 @@ We provide personal information to our affiliates and other trusted businesses o",
+   "lines": [
+    {
+     "t": " ",
+     "s": "For legal reasons"
+    },
+    {
+     "t": " ",
+     "s": "We will share personal information outside of Google if we have a good-faith belief that disclosure of the information is reasonably necessary to:"
+    },
+    {
+     "t": " ",
+     "s": "Respond to any applicable law, regulation, legal process, or enforceable governmental request . We share information about the number and type of requests we receive from governments in our Transparency Report ."
+    },
+    {
+     "t": "-",
+     "s": "Enforce applicable Terms of Service, including investigation of potential violations."
+    },
+    {
+     "t": "+",
+     "s": "Enforce applicable Terms of Service, including investigation of potential violations ."
+    },
+    {
+     "t": " ",
+     "s": "Detect, prevent, or otherwise address fraud, security, or technical issues."
+    },
+    {
+     "t": "-",
+     "s": "Protect against harm to the rights, property or safety of Google, our users , or the public."
+    },
+    {
+     "t": "+",
+     "s": "Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "We may share non-personally identifiable information publicly and with our partners — like publishers, advertisers, developers, or rights holders. For example, we share information publicly to show trends about the general use of our services. We also allow specific partners to collect information from your browser or device for advertising and measurement purposes using their own cookies or similar technologies."
+    },
+    {
+     "t": " ",
+     "s": "If Google is involved in a merger, acquisition, or sale of assets, we’ll continue to ensure the confidentiality of your personal information and give affected users notice before personal information is transferred or becomes subject to a different privacy policy."
+    }
+   ]
+  },
+  {
+   "header": "@@ -660,7 +660,7 @@ For example, we continuously monitor our systems to look for problems. And if we",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Information about things near your device"
+    },
+    {
+     "t": " ",
+     "s": "If you use Google’s Location services on Android, we can improve the performance of apps that rely on your location, like Google Maps. If you use Google’s Location services, your device sends information to Google about its location, sensors (like accelerometer), and nearby cell towers and Wi-Fi access points (like MAC address and signal strength). All these things help to determine your location. You can use your device settings to enable Google Location services. Learn more"
+    },
+    {
+     "t": " ",
+     "s": "legal process, or enforceable governmental request"
+    },
+    {
+     "t": "-",
+     "s": "Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests. Our legal team reviews each and every request, regardless of type, and we frequently push back when a request appears to be overly broad or doesn’t follow the correct process. Learn more in our Transparency Report ."
+    },
+    {
+     "t": "+",
+     "s": "Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests. For more information about how Google responds to such requests, see our data disclosure policies ."
+    },
+    {
+     "t": " ",
+     "s": "make improvements"
+    },
+    {
+     "t": " ",
+     "s": "For example, we use cookies to analyze how people interact with our services. And that analysis can help us build better products. For example, it may help us discover that it’s taking people too long to complete a certain task or that they have trouble finishing steps at all. We can then redesign that feature and improve the product for everyone."
+    },
+    {
+     "t": " ",
+     "s": "may link information"
+    }
+   ]
+  },
+  {
+   "header": "@@ -740,6 +740,8 @@ If you’re a user in the EU, the decisions you make on linking services will af",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Views and interactions with content and ads"
+    },
+    {
+     "t": " ",
+     "s": "For example, we collect information about views and interactions with ads so we can provide aggregated reports to advertisers, like telling them whether we served their ad on a page and whether the ad was likely seen by a viewer. We may also measure other interactions, such as how you move your mouse over an ad or if you interact with the page on which the ad appears."
+    },
+    {
+     "t": "+",
+     "s": "violations"
+    },
+    {
+     "t": "+",
+     "s": "This includes identifying and addressing illegal activity, such as activity involving child sexual abuse material."
+    },
+    {
+     "t": " ",
+     "s": "your activity on other sites and apps"
+    },
+    {
+     "t": " ",
+     "s": "This activity might come from your use of Google services, like from syncing your account with Chrome or your visits to sites and apps that partner with Google. Many websites and apps partner with Google to improve their content and services. For example, a website might use our advertising services (like AdSense) or analytics tools (like Google Analytics), or it might embed other content (such as videos from YouTube). These services may share information about your activity with Google and, depending on your account settings and the products in use (for instance, when a partner uses Google Analytics in conjunction with our advertising services), this data may be associated with your personal information."
+    },
+    {
+     "t": " ",
+     "s": "Learn more about how Google uses data when you use our partners' sites or apps."
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

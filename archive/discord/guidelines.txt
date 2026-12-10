@@ -5,7 +5,7 @@ Nitro 2 of 9
 Discover 3 of 9
 
 Resources
-Server Directory 1 of 2 Trending Games 2 of 2
+Server Directory 1 of 3 Trending Games 2 of 3 Popular Games 3 of 3
 
 Safety 4 of 9
 
@@ -64,7 +64,7 @@ Discover
 
 Discover Resources
 Server Directory
-Trending Games
+Trending Games Popular Games
 
 Safety
 

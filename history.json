@@ -1,5 +1,84 @@
 [
  {
+  "id": "2026-12-10-discord-guidelines",
+  "date": "2026-12-10",
+  "slug": "discord",
+  "company": "Discord",
+  "doc": "guidelines",
+  "docTitle": "Community Guidelines",
+  "kind": "change",
+  "added": 2,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-10-discord-law-enforcement",
+  "date": "2026-12-10",
+  "slug": "discord",
+  "company": "Discord",
+  "doc": "law-enforcement",
+  "docTitle": "Working with Law Enforcement",
+  "kind": "change",
+  "added": 2,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-10-discord-privacy",
+  "date": "2026-12-10",
+  "slug": "discord",
+  "company": "Discord",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 2,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-10-discord-terms",
+  "date": "2026-12-10",
+  "slug": "discord",
+  "company": "Discord",
+  "doc": "terms",
+  "docTitle": "Terms of Service",
+  "kind": "change",
+  "added": 2,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-10-element-privacy",
+  "date": "2026-12-10",
+  "slug": "element",
+  "company": "Element (Matrix)",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 6,
+  "removed": 4,
+  "minor": true,
+  "minorReason": "5 short labels, no prose and no tracked vocabulary: \"Engineering\", \"Labs\", \"Engineering\", \"Labs\", \"Engineering\""
+ },
+ {
+  "id": "2026-12-10-google-privacy",
+  "date": "2026-12-10",
+  "slug": "google",
+  "company": "Google (Gmail)",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 10,
+  "removed": 8
+ },
+ {
+  "id": "2026-12-10-proton-security",
+  "date": "2026-12-10",
+  "slug": "proton",
+  "company": "Proton",
+  "doc": "security",
+  "docTitle": "Security / E2EE description",
+  "kind": "change",
+  "added": 1,
+  "removed": 1
+ },
+ {
   "id": "2026-12-09-breyer-chat-control",
   "date": "2026-12-09",
   "slug": "breyer",

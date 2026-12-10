@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-10-proton-security",
+ "date": "2026-12-10",
+ "slug": "proton",
+ "doc": "security",
+ "hunks": [
+  {
+   "header": "@@ -17,7 +17,7 @@ Switch from",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Gmail Fastmail Tuta"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Resources"
+    },
+    {
+     "t": "-",
+     "s": "Proton Mail news Learn how encryption works End-to-end encryption Zero-access encryption Privacy guides Create an email without phone number"
+    },
+    {
+     "t": "+",
+     "s": "Proton Mail news Learn how encryption works End-to-end encryption Zero-access encryption Privacy guides Create an email without phone number Email signature generator"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Pricing"
+    },
+    {
+     "t": " ",
+     "s": "Personal plans"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

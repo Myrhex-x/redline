@@ -17,7 +17,7 @@ Switch from
 Gmail Fastmail Tuta
 
 Resources
-Proton Mail news Learn how encryption works End-to-end encryption Zero-access encryption Privacy guides Create an email without phone number
+Proton Mail news Learn how encryption works End-to-end encryption Zero-access encryption Privacy guides Create an email without phone number Email signature generator
 
 Pricing
 Personal plans

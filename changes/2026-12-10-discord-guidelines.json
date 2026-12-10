@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-10-discord-guidelines",
+ "date": "2026-12-10",
+ "slug": "discord",
+ "doc": "guidelines",
+ "hunks": [
+  {
+   "header": "@@ -5,7 +5,7 @@ Nitro 2 of 9",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Discover 3 of 9"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Resources"
+    },
+    {
+     "t": "-",
+     "s": "Server Directory 1 of 2 Trending Games 2 of 2"
+    },
+    {
+     "t": "+",
+     "s": "Server Directory 1 of 3 Trending Games 2 of 3 Popular Games 3 of 3"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Safety 4 of 9"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -64,7 +64,7 @@ Discover",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Discover Resources"
+    },
+    {
+     "t": " ",
+     "s": "Server Directory"
+    },
+    {
+     "t": "-",
+     "s": "Trending Games"
+    },
+    {
+     "t": "+",
+     "s": "Trending Games Popular Games"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Safety"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
