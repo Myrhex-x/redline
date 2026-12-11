@@ -1,5 +1,27 @@
 [
  {
+  "id": "2026-12-11-telegram-privacy",
+  "date": "2026-12-11",
+  "slug": "telegram",
+  "company": "Telegram",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 15,
+  "removed": 1
+ },
+ {
+  "id": "2026-12-11-yahoo-privacy",
+  "date": "2026-12-11",
+  "slug": "yahoo",
+  "company": "Yahoo Mail",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy (EU)",
+  "kind": "change",
+  "added": 1,
+  "removed": 0
+ },
+ {
   "id": "2026-12-10-discord-guidelines",
   "date": "2026-12-10",
   "slug": "discord",
