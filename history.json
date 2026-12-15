@@ -1,5 +1,42 @@
 [
  {
+  "id": "2026-12-15-google-privacy",
+  "date": "2026-12-15",
+  "slug": "google",
+  "company": "Google (Gmail)",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 2,
+  "removed": 0,
+  "minor": true,
+  "minorReason": "1 short label, no prose and no tracked vocabulary: \"keyboard_arrow_up\""
+ },
+ {
+  "id": "2026-12-15-proton-privacy",
+  "date": "2026-12-15",
+  "slug": "proton",
+  "company": "Proton",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 2,
+  "removed": 2
+ },
+ {
+  "id": "2026-12-15-proton-security",
+  "date": "2026-12-15",
+  "slug": "proton",
+  "company": "Proton",
+  "doc": "security",
+  "docTitle": "Security / E2EE description",
+  "kind": "change",
+  "added": 1,
+  "removed": 1,
+  "minor": true,
+  "minorReason": "2 short labels, no prose and no tracked vocabulary: \"Create a free account\", \"Create a free account Loadin\""
+ },
+ {
   "id": "2026-12-11-telegram-privacy",
   "date": "2026-12-11",
   "slug": "telegram",

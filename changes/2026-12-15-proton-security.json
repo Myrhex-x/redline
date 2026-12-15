@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-15-proton-security",
+ "date": "2026-12-15",
+ "slug": "proton",
+ "doc": "security",
+ "hunks": [
+  {
+   "header": "@@ -166,7 +166,7 @@ Get your encrypted inbox with Proton Mail",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Proton Mail is trusted by tens of millions of people worldwide to keep their communications private."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Create a free account"
+    },
+    {
+     "t": "+",
+     "s": "Create a free account Loading…"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Unique defenses"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

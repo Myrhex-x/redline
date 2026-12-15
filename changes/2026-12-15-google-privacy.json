@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-15-google-privacy",
+ "date": "2026-12-15",
+ "slug": "google",
+ "doc": "privacy",
+ "hunks": [
+  {
+   "header": "@@ -746,6 +746,8 @@ your activity on other sites and apps",
+   "lines": [
+    {
+     "t": " ",
+     "s": "This activity might come from your use of Google services, like from syncing your account with Chrome or your visits to sites and apps that partner with Google. Many websites and apps partner with Google to improve their content and services. For example, a website might use our advertising services (like AdSense) or analytics tools (like Google Analytics), or it might embed other content (such as videos from YouTube). These services may share information about your activity with Google and, depending on your account settings and the products in use (for instance, when a partner uses Google Analytics in conjunction with our advertising services), this data may be associated with your personal information."
+    },
+    {
+     "t": " ",
+     "s": "Learn more about how Google uses data when you use our partners' sites or apps."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "keyboard_arrow_up"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "close"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "close"
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}
