@@ -82,13 +82,14 @@ Open menu
 
 Email that puts your security first
 
-Our top priority is keeping your data safe.
+Proton Mail is protected by multiple layers of security and trusted by journalists, security experts, and millions of people around the world.
 
 Create a free account Get Mail for Business
 
-Encryption Open source Unique defenses Community
-
-Proton Mail is protected by multiple layers of security and trusted by journalists, security experts, and millions of people around the world.
+Encryption
+Open source
+Unique defenses
+Community
 
 Encryption
 
@@ -108,6 +109,8 @@ Proton Sentinel
 Proton Sentinel is our most advanced account security system, going beyond Proton’s highly secure default protections.
 Accounts enrolled in the Sentinel program are monitored 24/7 by our threat detection platform and teams of security analysts who specialize in detecting infiltration and takeover attempts.
 By combining AI with human expertise, Proton Sentinel ensures a level of security for people at higher risk of attacks that exceeds what is possible with automated systems alone.
+
+Learn about Proton Sentinel
 
 Password-protected Emails
 
@@ -323,7 +326,7 @@ Secure your emails with Proton Mail
 
 One account for all Proton services.
 
-Get a free account
+Create a free account
 
 Privacy by default
 

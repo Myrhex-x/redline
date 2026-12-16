@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-16-proton-security",
+ "date": "2026-12-16",
+ "slug": "proton",
+ "doc": "security",
+ "hunks": [
+  {
+   "header": "@@ -82,13 +82,14 @@ Open menu",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Email that puts your security first"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Our top priority is keeping your data safe."
+    },
+    {
+     "t": "+",
+     "s": "Proton Mail is protected by multiple layers of security and trusted by journalists, security experts, and millions of people around the world."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Create a free account Get Mail for Business"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Encryption Open source Unique defenses Community"
+    },
+    {
+     "t": "-",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Proton Mail is protected by multiple layers of security and trusted by journalists, security experts, and millions of people around the world."
+    },
+    {
+     "t": "+",
+     "s": "Encryption"
+    },
+    {
+     "t": "+",
+     "s": "Open source"
+    },
+    {
+     "t": "+",
+     "s": "Unique defenses"
+    },
+    {
+     "t": "+",
+     "s": "Community"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Encryption"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "header": "@@ -109,6 +110,8 @@ Proton Sentinel is our most advanced account security system, going beyond Proto",
+   "lines": [
+    {
+     "t": " ",
+     "s": "Accounts enrolled in the Sentinel program are monitored 24/7 by our threat detection platform and teams of security analysts who specialize in detecting infiltration and takeover attempts."
+    },
+    {
+     "t": " ",
+     "s": "By combining AI with human expertise, Proton Sentinel ensures a level of security for people at higher risk of attacks that exceeds what is possible with automated systems alone."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "+",
+     "s": "Learn about Proton Sentinel"
+    },
+    {
+     "t": "+",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Password-protected Emails"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "The easiest way to send end-to-end encrypted emails is if both the sender and recipient use Proton Mail."
+    }
+   ]
+  },
+  {
+   "header": "@@ -323,7 +326,7 @@ Secure your emails with Proton Mail",
+   "lines": [
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "One account for all Proton services."
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": "-",
+     "s": "Get a free account"
+    },
+    {
+     "t": "+",
+     "s": "Create a free account"
+    },
+    {
+     "t": " ",
+     "s": ""
+    },
+    {
+     "t": " ",
+     "s": "Privacy by default"
+    },
+    {
+     "t": " ",
+     "s": ""
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

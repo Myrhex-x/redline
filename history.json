@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-16-proton-security",
+  "date": "2026-12-16",
+  "slug": "proton",
+  "company": "Proton",
+  "doc": "security",
+  "docTitle": "Security / E2EE description",
+  "kind": "change",
+  "added": 8,
+  "removed": 5
+ },
+ {
   "id": "2026-12-15-google-privacy",
   "date": "2026-12-15",
   "slug": "google",
