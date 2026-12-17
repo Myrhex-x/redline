@@ -1,5 +1,18 @@
 [
  {
+  "id": "2026-12-17-google-privacy",
+  "date": "2026-12-17",
+  "slug": "google",
+  "company": "Google (Gmail)",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 0,
+  "removed": 1,
+  "minor": true,
+  "minorReason": "no changed lines"
+ },
+ {
   "id": "2026-12-16-proton-security",
   "date": "2026-12-16",
   "slug": "proton",
