@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-18-x-privacy",
+  "date": "2026-12-18",
+  "slug": "x",
+  "company": "X",
+  "doc": "privacy",
+  "docTitle": "Privacy Policy",
+  "kind": "change",
+  "added": 110,
+  "removed": 302
+ },
+ {
   "id": "2026-12-17-google-privacy",
   "date": "2026-12-17",
   "slug": "google",
