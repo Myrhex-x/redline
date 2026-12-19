@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-19-eu-parliament-csar-train",
+  "date": "2026-12-19",
+  "slug": "eu-parliament",
+  "company": "European Parliament",
+  "doc": "csar-train",
+  "docTitle": "Legislative train: combating child sexual abuse online",
+  "kind": "change",
+  "added": 3,
+  "removed": 2
+ },
+ {
   "id": "2026-12-18-x-privacy",
   "date": "2026-12-18",
   "slug": "x",
